@@ -1,0 +1,69 @@
+:root {
+  /* scale */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-marquee: clamp(2.6rem, 7.4vw, 6.75rem);
+  --text-card: clamp(4rem, 15vw, 12.5rem);
+  --text-section: clamp(2.25rem, 4vw + 0.75rem, 4.5rem);
+  --text-title: clamp(1.5rem, 1.2vw + 1rem, 2.125rem);
+  --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.4375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-scene: 900ms;
+  --container: 1240px; --gutter: 56px; --gap-columns: 40px; --section-gap-s: 96px; --section-gap: 136px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --nav-h: 56px;
+
+  /* the house: red velvet, bulb light, brass */
+  --color-velvet: oklch(25% 0.092 21);
+  --color-velvet-fold: oklch(21% 0.082 20);
+  --color-velvet-deep: oklch(17.5% 0.062 19);
+  --color-booth: oklch(13.5% 0.03 18);
+  --color-bulb: oklch(95.5% 0.05 93);
+  --color-bulb-2: oklch(87% 0.045 86);
+  --color-rose: oklch(74% 0.055 32);
+  --color-brass: oklch(84% 0.155 84);
+  --color-brass-deep: oklch(66% 0.14 70);
+  --color-brass-ink: oklch(21% 0.05 60);
+  --color-screen: oklch(95.5% 0.008 250);
+  --color-screen-2: oklch(90.5% 0.012 250);
+  --color-screen-ink: oklch(21% 0.035 20);
+  --color-screen-muted: oklch(43% 0.03 20);
+  --color-screen-rule: oklch(80% 0.014 250);
+  --color-screen-accent: oklch(44% 0.16 24);
+  --color-ticket-a: oklch(86% 0.105 78);
+  --color-ticket-b: oklch(84% 0.075 28);
+  --color-ticket-c: oklch(88% 0.06 165);
+  --color-ticket-ink: oklch(23% 0.05 30);
+  --color-band: oklch(47% 0.115 152);
+  --color-band-ink: oklch(97% 0.02 150);
+  --color-up: oklch(84% 0.15 150);
+  --color-down: oklch(76% 0.15 30);
+  --color-film: oklch(11% 0.012 20);
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+
+  /* roles (dark house by default) */
+  --color-paper: oklch(25% 0.092 21); --color-paper-2: oklch(17.5% 0.062 19); --color-paper-3: oklch(13.5% 0.03 18);
+  --color-ink: oklch(95.5% 0.05 93); --color-ink-2: oklch(87% 0.045 86); --color-muted: oklch(74% 0.055 32);
+  --color-rule: oklch(40% 0.09 22);
+  --color-accent: oklch(84% 0.155 84); --color-accent-ink: oklch(21% 0.05 60); --color-focus: oklch(91% 0.17 98);
+
+  --font-display: "Antonio", "Arial Narrow", "Helvetica Neue Condensed", Impact, sans-serif;
+  --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Courier Prime", "Courier New", ui-monospace, monospace;
+
+  --radius-card: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: 0.005em;
+  --glow-bulb: 0 0 18px color-mix(in oklab, var(--color-brass) 55%, transparent);
+}
+
+/* declared theme blocks: a section lit by the screen, a section in the booth */
+.on-screen {
+  --color-paper: oklch(95.5% 0.008 250); --color-paper-2: oklch(90.5% 0.012 250);
+  --color-ink: oklch(21% 0.035 20); --color-ink-2: oklch(21% 0.035 20); --color-muted: oklch(43% 0.03 20);
+  --color-rule: oklch(80% 0.014 250); --color-accent: oklch(44% 0.16 24); --color-accent-ink: oklch(95.5% 0.008 250);
+  --color-focus: oklch(44% 0.16 24);
+}
+.in-booth {
+  --color-paper: oklch(13.5% 0.03 18); --color-paper-2: oklch(11% 0.012 20);
+  --color-rule: oklch(30% 0.03 20); --color-muted: oklch(72% 0.03 40);
+}

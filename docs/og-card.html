@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share card source</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Unbounded:wght@800&display=block">
+<!-- Source for og.png (1200 x 630). Render with headless Chrome; see docs/DAILY.md. -->
+<style>
+:root {
+  --color-paper: oklch(19% 0.038 240); --color-paper-3: oklch(14.5% 0.03 240);
+  --color-ink: oklch(96.5% 0.012 95); --color-ink-2: oklch(86% 0.022 235);
+  --color-sun: oklch(80% 0.15 58); --color-sun-hot: oklch(90% 0.12 85);
+  --font-display: "Unbounded", sans-serif; --font-body: "Schibsted Grotesk", sans-serif;
+}
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { position: relative; background: linear-gradient(to bottom, var(--color-paper-3), var(--color-paper) 55%, color-mix(in oklab, var(--color-sun) 26%, var(--color-paper))); color: var(--color-ink); font-family: var(--font-body); }
+.sun { position: absolute; right: 40px; bottom: -270px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle at 50% 38%, var(--color-sun-hot), var(--color-sun) 58%); box-shadow: 0 0 140px 30px color-mix(in oklab, var(--color-sun) 45%, transparent); }
+.in { position: absolute; left: 80px; top: 80px; right: 80px; }
+.mark { font-family: var(--font-display); font-weight: 800; font-size: 34px; }
+h1 { margin: 120px 0 0; font-family: var(--font-display); font-weight: 800; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; max-width: 720px; }
+p { margin: 28px 0 0; font-size: 30px; color: var(--color-ink-2); max-width: 520px; }
+</style>
+</head>
+<body>
+<div class="sun"></div>
+<div class="in">
+  <div class="mark">One Day Late</div>
+  <h1>Yesterday, in one page.</h1>
+  <p>The day’s news as one story, in a design built around it.</p>
+</div>
+</body>
+</html>

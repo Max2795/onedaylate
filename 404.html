@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | One Day Late</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="This page does not exist on One Day Late. Go back to the latest day.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&family=Unbounded:wght@800&display=swap">
+<style>
+/* Hallmark · shape: single screen (a missed page, the sun already set) · genre: editorial · theme: custom, shares the start page · job: find the way back · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, one screen with one joke and one way home */
+/* Hallmark · dismissed 25 · the 404 line is a one-sentence lede, so 36ch holds */
+:root {
+  --color-paper: oklch(19% 0.038 240); --color-paper-3: oklch(14.5% 0.03 240);
+  --color-ink: oklch(96.5% 0.012 95); --color-ink-2: oklch(86% 0.022 235); --color-muted: oklch(72% 0.035 235);
+  --color-accent: oklch(80% 0.15 58); --color-accent-ink: oklch(19% 0.038 240); --color-focus: oklch(88% 0.14 80);
+  --color-sun: oklch(80% 0.15 58); --color-sun-hot: oklch(90% 0.12 85);
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif; --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --space-sm: 12px; --space-lg: 24px; --space-xl: 40px;
+  --text-md: 1.0625rem; --text-lead: clamp(1.125rem, 0.5vw + 1rem, 1.375rem); --text-hero: clamp(2.25rem, 5vw, 4.5rem);
+  --gutter: 24px; --radius: 8px; --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; position: relative; isolation: isolate; overflow: clip; background: linear-gradient(to bottom, var(--color-paper-3), var(--color-paper)); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; }
+::selection { background: var(--color-accent); color: var(--color-accent-ink); }
+html { scrollbar-color: var(--color-muted) var(--color-paper-3); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+main { max-width: 40rem; padding: var(--space-xl) var(--gutter); }
+h1 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: var(--text-hero); line-height: 1.04; letter-spacing: -0.035em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: var(--space-lg) 0 0; font-size: var(--text-lead); color: var(--color-ink-2); max-width: 36ch; }
+.btn { display: inline-block; margin-top: var(--space-xl); padding: var(--space-sm) var(--space-lg); border-radius: var(--radius); background: var(--color-accent); color: var(--color-accent-ink); font-weight: 700; text-decoration: none; transition: transform 200ms var(--ease-out); }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: none; }
+.sun { position: absolute; z-index: -1; left: 50%; bottom: -60vmin; width: 90vmin; aspect-ratio: 1; margin-left: -45vmin; border-radius: 50%; background: radial-gradient(circle at 50% 30%, var(--color-sun-hot), var(--color-sun) 60%); opacity: 0.85; animation: set 2400ms var(--ease-out) both; }
+@keyframes set { from { transform: translateY(-30%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .sun { animation: none; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+<div class="sun" aria-hidden="true"></div>
+<main>
+  <h1>This page is later than we are.</h1>
+  <p>The address may be mistyped, or the page has not been written yet.</p>
+  <a class="btn" href="/">Go to the latest day</a>
+</main>
+</body>
+</html>

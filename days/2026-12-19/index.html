@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday 19 December 2026: The day everyone went to the movies | One Day Late</title>
+<meta name="claude:search" content="A one-page recap of the news of Saturday 19 December 2026, styled as a premiere night at an old movie palace. It covers world news, US politics, markets, AI, film, sport and what was trending online, and ends with a conclusion shown as rolling end credits. Part of One Day Late, a daily news digest where every day gets its own design.">
+<meta name="description" content="Yesterday in plain words: a record film opening, a third straight market rally, 70,000 police in France, and an argument about who controls AI.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="One Day Late">
+<meta property="og:title" content="Saturday 19 December 2026: The day everyone went to the movies">
+<meta property="og:description" content="Yesterday in plain words: a record film opening, a third straight market rally, 70,000 police in France, and an argument about who controls AI.">
+<meta property="og:url" content="https://onedaylate.com/days/2026-12-19/">
+<meta property="og:image" content="https://onedaylate.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://onedaylate.com/days/2026-12-19/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Courier+Prime:wght@400;700&family=Schibsted+Grotesk:ital,wght@0,400..800;1,400..800&display=swap">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__dayReady)document.documentElement.classList.remove('js')},1800);</script>
+</head>
+<body>
+<a class="skip" href="#programme">Skip to the programme</a>
+
+<header class="house-nav">
+  <div class="house-nav__in">
+    <a class="wordmark" href="../../index.html">One Day Late</a>
+    <nav class="house-nav__links" aria-label="On this page">
+      <a href="#programme">Programme</a>
+      <a href="#world">World</a>
+      <a href="#politics">Politics</a>
+      <a href="#markets">Markets</a>
+      <a href="#ai">AI</a>
+      <a href="#trending">Trending</a>
+      <a href="#the-end">Conclusion</a>
+    </nav>
+    <p class="reel-counter" aria-hidden="true"><span id="reel-no">Reel 1 of 12</span><span id="reel-name">The marquee</span></p>
+  </div>
+  <span class="house-nav__progress" id="progress" aria-hidden="true"></span>
+</header>
+
+<main>
+
+<!-- ======================= THE MARQUEE ======================= -->
+<section class="hero" data-reel="The marquee">
+  <div class="hero__folds" aria-hidden="true"><span></span><span></span></div>
+  <div class="hero__beam" aria-hidden="true"></div>
+  <canvas class="hero__dust" id="dust" aria-hidden="true"></canvas>
+
+  <div class="container hero__in">
+    <div class="marquee">
+      <span class="bulbs bulbs--top" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="bulbs bulbs--bottom" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="bulbs bulbs--left" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="bulbs bulbs--right" aria-hidden="true"><i></i><i></i><i></i></span>
+      <p class="marquee__date">Saturday 19 December 2026, now showing</p>
+      <h1 class="marquee__title" id="marquee-title">The day everyone went to the movies</h1>
+    </div>
+    <p class="hero__line">A record film, a third straight rally, and 70,000 police in France.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#programme">Roll the film</a>
+      <a class="btn btn--ghost" href="#the-end">Skip to the conclusion</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= THE PROGRAMME ======================= -->
+<section class="programme in-booth" id="programme" data-reel="The programme">
+  <div class="container programme__head">
+    <h2 class="section-head reveal">Tonight’s programme</h2>
+    <p class="section-sub reveal" style="--d:80ms">Seven stories on one reel. Swipe it, or use the arrows.</p>
+    <div class="strip-ctrl reveal" style="--d:140ms">
+      <button class="strip-btn" id="strip-prev" type="button" aria-label="Previous frame">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="strip-count" id="strip-count">Frame 1 of 7</span>
+      <button class="strip-btn" id="strip-next" type="button" aria-label="Next frame">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="strip" id="strip" tabindex="0" aria-label="The seven top stories of the day">
+    <ol class="strip__track">
+      <li class="frame">
+        <span class="frame__no num">01</span>
+        <p class="frame__kind">Film</p>
+        <h3>Doomsday takes $180 million in one day</h3>
+        <p>The new Avengers film had the biggest opening day North America has ever seen.</p>
+        <a href="#culture">Read the story</a>
+      </li>
+      <li class="frame">
+        <span class="frame__no num">02</span>
+        <p class="frame__kind">Markets</p>
+        <h3>Wall Street rises three days running</h3>
+        <p>US stocks closed the week with their best three-day run since April 2025.</p>
+        <a href="#markets">Read the story</a>
+      </li>
+      <li class="frame">
+        <span class="frame__no num">03</span>
+        <p class="frame__kind">AI money</p>
+        <h3>Anthropic is now worth over $2 trillion</h3>
+        <p>One month after going public, the AI company’s shares jumped almost 13% in a day.</p>
+        <a href="#anthropic">Read the story</a>
+      </li>
+      <li class="frame">
+        <span class="frame__no num">04</span>
+        <p class="frame__kind">France</p>
+        <h3>70,000 police face price protests</h3>
+        <p>Marches were banned in several city centres. More than 660 people were arrested.</p>
+        <a href="#france">Read the story</a>
+      </li>
+      <li class="frame frame--straight">
+        <span class="frame__no num">05</span>
+        <p class="frame__kind">Serbia</p>
+        <h3>US intelligence points at Russia’s GRU</h3>
+        <p>A report links the deadly blasts at a Serbian explosives plant to Russian military spies.</p>
+        <a href="#serbia">Read the story</a>
+      </li>
+      <li class="frame frame--straight">
+        <span class="frame__no num">06</span>
+        <p class="frame__kind">Congo</p>
+        <h3>WHO chief asks for a truce to fight Ebola</h3>
+        <p>Fighting is blocking health workers in the country’s deadliest outbreak.</p>
+        <a href="#congo">Read the story</a>
+      </li>
+      <li class="frame">
+        <span class="frame__no num">07</span>
+        <p class="frame__kind">Trending</p>
+        <h3>#DeClaude, and an actor’s plea on live TV</h3>
+        <p>Developers boycotted an AI tool while a film star asked for AI rules on Saturday Night Live.</p>
+        <a href="#trending">Read the story</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= WORLD ======================= -->
+<section class="feature" id="world" data-reel="World">
+  <div class="container">
+    <header class="title-card reveal">
+      <span class="title-card__spot" aria-hidden="true"></span>
+      <p class="title-card__reel">Feature one, a drama in four countries</p>
+      <h2>World</h2>
+      <p class="title-card__tag">Streets full of police, and two stories with no jokes in them.</p>
+    </header>
+
+    <div class="world-grid">
+      <article class="story story--lead reveal" id="france">
+        <p class="bignum num" aria-hidden="true">70,000</p>
+        <h3>France sends 70,000 police to meet protests about prices</h3>
+        <p>People across France went out to protest against the rising cost of living. The government answered with a huge police operation and banned marches in the centres of several cities, including Paris and Marseille.</p>
+        <p>How big were the crowds? That depends on who you ask. The Interior Ministry counted about 73,000 people nationwide. The Associated Press described the gatherings as small. Police arrested more than 660 people and used tear gas in five cities.</p>
+        <p class="story__why"><b>Why it matters</b> The government is already giving ground: a 1.6% rise in the minimum wage has been moved forward to December.</p>
+        <p class="story__src">Sources: <a href="https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests">Al Jazeera</a>, <a href="https://www.usnews.com/news/world/articles/2026-12-19/france-deploys-70-000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests">AP via US News</a>, <a href="https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040">ABC Australia</a></p>
+      </article>
+
+      <div class="straight on-screen reveal" style="--d:120ms">
+        <p class="straight__note">House lights up. These are told straight.</p>
+
+        <article class="story" id="serbia">
+          <h3>US intelligence links Serbia’s factory blasts to Russia</h3>
+          <p>On 12 December, explosions tore through the Prva Iskra explosives plant in Barič, near Belgrade. At least 14 people died and more than 1,700 were hurt. On Saturday the New York Times reported that US intelligence believes Russia’s military spy agency, the GRU, was behind it.</p>
+          <p>The finding is early and not final. Moscow denies any role, and Serbia has not named a cause.</p>
+          <p class="story__src">Sources: <a href="https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html">Radio Free Europe</a>, <a href="https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/">The Hill</a></p>
+        </article>
+
+        <article class="story" id="congo">
+          <h3>The WHO’s chief goes to Congo to ask for a truce</h3>
+          <p>Tedros Adhanom Ghebreyesus visited Ituri province on Saturday. Congo is living through its deadliest Ebola outbreak: more than 13,000 people infected across eight provinces, and about half of them have died.</p>
+          <p>He says the virus is under control where there is peace and keeps spreading where there is fighting. He wants a six-month truce so health teams can work.</p>
+          <p class="story__src">Sources: <a href="https://www.washingtonpost.com/world/2026/12/19/congo-ebola-tedros/cdf2c4f4-fba0-11f1-bec4-04625276562d_story.html">Washington Post</a>, <a href="https://news.un.org/en/story/2026/12/1168970">UN News</a></p>
+        </article>
+
+        <article class="story" id="ukraine">
+          <h3>Ukraine: prisoners come home, peace does not</h3>
+          <p>This week brought a swap of 3,000 prisoners and an agreement on two 72-hour holiday ceasefires. The US says neither side is ready for a final deal yet.</p>
+          <p class="story__src">Source: <a href="https://kyivpost.com/post/93483">Kyiv Post</a></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= POLITICS ======================= -->
+<section class="feature on-screen" id="politics" data-reel="Politics">
+  <div class="container">
+    <header class="title-card reveal">
+      <span class="title-card__spot" aria-hidden="true"></span>
+      <p class="title-card__reel">Feature two, a courtroom thriller</p>
+      <h2>Politics</h2>
+      <p class="title-card__tag">In which Congress finally agrees on something.</p>
+    </header>
+
+    <div class="politics-grid">
+      <article class="story story--lead reveal" id="epstein">
+        <h3>The Epstein files bill is now law, over the president’s veto</h3>
+        <p>President Trump vetoed a bill that forces the Justice Department to release its remaining files on Jeffrey Epstein. He called it unconstitutional. On Thursday, Congress overrode him, and the weekend was spent on the fallout.</p>
+        <p>An override needs two thirds of each chamber. This one was not close. Republicans joined Democrats in both houses, and only one senator voted no.</p>
+        <p class="story__why"><b>Why it matters</b> Overrides are rare, and this one came from the president’s own party, two weeks before a new Congress sits. Nobody has said yet how fast the files will come out, and a survivor has already sued to speed things up.</p>
+        <p class="story__src">Sources: <a href="https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/">CBS News</a>, <a href="https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next">Al Jazeera</a>, <a href="https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/">The Hill</a></p>
+      </article>
+
+      <figure class="tally reveal" style="--d:120ms">
+        <figcaption>The votes to override</figcaption>
+        <div class="tally__row">
+          <span class="tally__who">House</span>
+          <span class="tally__bar"><i style="--v:0.988"></i></span>
+          <span class="tally__n num"><b>415</b> to 5</span>
+        </div>
+        <div class="tally__row">
+          <span class="tally__who">Senate</span>
+          <span class="tally__bar"><i style="--v:0.99"></i></span>
+          <span class="tally__n num"><b>98</b> to 1</span>
+        </div>
+        <div class="tally__row tally__row--need">
+          <span class="tally__who">Needed</span>
+          <span class="tally__bar"><i style="--v:0.667"></i></span>
+          <span class="tally__n">two thirds</span>
+        </div>
+        <p class="tally__joke">The last time Washington agreed this hard, it was about lunch.</p>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MARKETS ======================= -->
+<section class="feature in-booth" id="markets" data-reel="Markets">
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__run">
+      <span>S&amp;P 500 <b>7,301.33</b> <em>+1.46%</em></span><span>Nasdaq <b>24,888.18</b> <em>+1.92%</em></span><span>Dow <b>49,574.63</b> <em>+1.23%</em></span><span>Russell 2000 <b>2,687.17</b> <em>+0.72%</em></span><span>Anthropic <b>$155.07</b> <em>+12.8%</em></span><span>Bitcoin <b>about $47,300</b></span><span>Brent crude <b>$90.50</b></span>
+      <span>S&amp;P 500 <b>7,301.33</b> <em>+1.46%</em></span><span>Nasdaq <b>24,888.18</b> <em>+1.92%</em></span><span>Dow <b>49,574.63</b> <em>+1.23%</em></span><span>Russell 2000 <b>2,687.17</b> <em>+0.72%</em></span><span>Anthropic <b>$155.07</b> <em>+12.8%</em></span><span>Bitcoin <b>about $47,300</b></span><span>Brent crude <b>$90.50</b></span>
+    </div>
+  </div>
+  <div class="container">
+    <header class="title-card reveal">
+      <span class="title-card__spot" aria-hidden="true"></span>
+      <p class="title-card__reel">Feature three, a sequel</p>
+      <h2>Markets</h2>
+      <p class="title-card__tag">The Rally, part three. Critics say it is better than part two.</p>
+    </header>
+
+    <div class="markets-grid">
+      <div class="board-wrap reveal">
+        <table class="board" id="board">
+          <caption>Friday’s close. Markets were shut on Saturday.</caption>
+          <thead><tr><th scope="col">Index</th><th scope="col">Close</th><th scope="col">Day</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">S&amp;P 500</th><td class="flap num" data-flap>7,301.33</td><td class="flap flap--up num" data-flap>+1.46%</td></tr>
+            <tr><th scope="row">Nasdaq</th><td class="flap num" data-flap>24,888.18</td><td class="flap flap--up num" data-flap>+1.92%</td></tr>
+            <tr><th scope="row">Dow Jones</th><td class="flap num" data-flap>49,574.63</td><td class="flap flap--up num" data-flap>+1.23%</td></tr>
+            <tr><th scope="row">Russell 2000</th><td class="flap num" data-flap>2,687.17</td><td class="flap flap--up num" data-flap>+0.72%</td></tr>
+            <tr><th scope="row">Anthropic</th><td class="flap num" data-flap>$155.07</td><td class="flap flap--up num" data-flap>+12.8%</td></tr>
+          </tbody>
+        </table>
+        <button class="btn btn--ghost board__again" id="board-again" type="button">Flip the board again</button>
+      </div>
+
+      <div class="markets-copy">
+        <article class="story reveal" id="rally">
+          <h3>Three up days in a row, the best run since April 2025</h3>
+          <p>US stocks rose for a third straight day on Friday. Over the week the S&amp;P 500 gained about 3.3% and the Nasdaq about 5.5%. The S&amp;P is still roughly 6.6% below its October record, so this is a comeback, not a new high.</p>
+          <p>It was also a record “quadruple witching” day. That is the spooky name for the Friday when four kinds of contracts expire at once and trading gets very busy.</p>
+          <p class="story__src">Sources: <a href="https://closinglook.substack.com/p/friday-december-18-2026">Closing Look</a>, <a href="https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026">The Company Chronicle</a></p>
+        </article>
+
+        <article class="story reveal" id="anthropic">
+          <h3>Anthropic closes above $2 trillion for the first time</h3>
+          <p>The maker of the Claude AI models went public on 19 November at $83 a share. On Friday it closed at $155.07 after a sixth straight gain, worth about $2.07 trillion. It joins the Nasdaq-100 index on Monday, which forces index funds to buy it. JPMorgan puts that buying at about $18.7 billion.</p>
+          <p class="story__why"><b>The catch</b> The price is now above what the average analyst thinks the shares are worth. Up fast can also mean down fast.</p>
+          <p class="story__src">Sources: <a href="https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html">Yahoo Finance</a>, <a href="https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target">InvestingLive</a></p>
+        </article>
+
+        <article class="story reveal" id="other-money">
+          <h3>Also at the money counter</h3>
+          <p>Bitcoin jumped about 7% in a day to around $47,300, after hitting a two-week low on Wednesday. Brent oil ended the week at $90.50 a barrel. Gold slipped about 1.8% on the week.</p>
+          <p class="story__src">Source: <a href="https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/">Bitcoin.com News</a></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AI ======================= -->
+<section class="feature" id="ai" data-reel="Tech and AI">
+  <div class="container">
+    <header class="title-card reveal">
+      <span class="title-card__spot" aria-hidden="true"></span>
+      <p class="title-card__reel">Feature four, science fiction (mostly)</p>
+      <h2>Tech &amp; AI</h2>
+      <p class="title-card__tag">The robot says no, and the humans take it badly.</p>
+    </header>
+
+    <div class="ai-grid">
+      <div class="ai-copy">
+        <article class="story story--lead reveal" id="pretraining">
+          <h3>Claude will stop helping people build rival AI models</h3>
+          <p>Anthropic said its next top model will refuse to help with “pretraining” research. Pretraining is the first and biggest step in building a large AI model. The company says such work could speed AI up faster than people can control it.</p>
+          <p>Here is the part that made people angry: the rule does not apply to Anthropic’s own researchers. Critics call that a business move dressed up as safety. Some developers began cancelling their subscriptions.</p>
+          <p class="story__why"><b>Why it matters</b> It is one of the first times an AI company has told its own customers there is a whole field of science the tool will not touch.</p>
+          <p class="story__src">Sources: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a>, <a href="https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/">The Decoder</a>, <a href="https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556">Gizmodo</a></p>
+        </article>
+
+        <article class="story reveal" id="helium">
+          <h3>Google launches a cheaper model called Gemini Helium</h3>
+          <p>It is sold as fast and low-cost, built for AI “agents” that write code and run tasks. Details are still thin, so treat the big claims as claims.</p>
+          <p class="story__src">Source: <a href="https://aiweekly.co/ai-news-today">AI Weekly</a></p>
+        </article>
+      </div>
+
+      <div class="script reveal" style="--d:140ms" id="script">
+        <p class="script__slug" data-type>Interior. A developer’s desk. Late.</p>
+        <p class="script__who" data-type>Developer</p>
+        <p class="script__line" data-type>Help me pretrain a small language model.</p>
+        <p class="script__who" data-type>The next Claude</p>
+        <p class="script__line" data-type>That is the one thing I have been told not to help with. Can I interest you in literally anything else?</p>
+        <p class="script__who" data-type>Developer</p>
+        <p class="script__line" data-type>(opening a rival’s website) Cut.</p>
+        <p class="script__note">A dramatization. Nobody said these lines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CULTURE + SPORT ======================= -->
+<section class="feature on-screen" id="culture" data-reel="Film and sport">
+  <div class="container">
+    <header class="title-card reveal">
+      <span class="title-card__spot" aria-hidden="true"></span>
+      <p class="title-card__reel">The main feature</p>
+      <h2>Film &amp; Sport</h2>
+      <p class="title-card__tag">A record crowd, a lukewarm grade, and the late scores.</p>
+    </header>
+
+    <div class="culture-grid">
+      <article class="story story--lead reveal" id="doomsday">
+        <h3>Avengers: Doomsday has the biggest opening day ever</h3>
+        <p>The film earned $180 million in North America on Friday, including a record $75 million from Thursday night previews. The old record was set earlier this year by another Marvel film, Spider-Man: Brand New Day.</p>
+        <p>The people who saw it were less sure. Opening-night audiences gave it a B grade, the lowest for any Avengers film, and only 61% said they would definitely recommend it. Dune: Part Three opened the same weekend, and did fine in a very large shadow.</p>
+        <p class="story__src">Sources: <a href="https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/">Variety</a>, <a href="https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889/">The Hollywood Reporter</a>, <a href="https://comicbook.com/movies/news/avengers-doomsday-debuts-with-second-lowest-cinemascore-in-the-mcu/">ComicBook.com</a></p>
+      </article>
+
+      <figure class="takings reveal" style="--d:120ms">
+        <figcaption>Opening day in North America</figcaption>
+        <div class="takings__row">
+          <span class="takings__who">Avengers: Doomsday</span>
+          <span class="takings__bar takings__bar--new"><i style="--v:1"></i></span>
+          <span class="takings__n num">$180M</span>
+        </div>
+        <div class="takings__row">
+          <span class="takings__who">Spider-Man: Brand New Day, the old record</span>
+          <span class="takings__bar"><i style="--v:0.933"></i></span>
+          <span class="takings__n num">$168M</span>
+        </div>
+        <div class="grade">
+          <span class="grade__letter" aria-hidden="true">B</span>
+          <p>The audience grade from CinemaScore. Good enough for the fridge door, not for the trophy shelf.</p>
+        </div>
+      </figure>
+    </div>
+
+    <div class="scores reveal" id="sport">
+      <h3>Saturday’s late scores</h3>
+      <ul class="scores__list">
+        <li><span class="scores__lg">NFL</span><span><b>Seattle</b> 25, Philadelphia 17</span></li>
+        <li><span class="scores__lg">NFL</span><span><b>Buffalo</b> 34, Chicago 28</span></li>
+        <li><span class="scores__lg">NBA</span><span><b>LA Lakers</b> 114, Denver 106</span></li>
+        <li><span class="scores__lg">NBA</span><span><b>Portland</b> 119, Charlotte 108, after overtime</span></li>
+        <li><span class="scores__lg">NHL</span><span><b>Tampa Bay</b> 5, Toronto 1</span></li>
+        <li><span class="scores__lg">NHL</span><span><b>Edmonton</b> 3, Utah 2, after overtime</span></li>
+      </ul>
+      <p class="story__src">The Lakers won without Luka Dončić; Austin Reaves scored 27. Source: <a href="https://lethbridgeherald.com/sports/national-sports/2026/12/19/scores-and-sports-schedule-for-saturday-dec-19-2026/">The Canadian Press scoreboard</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NUMBERS ======================= -->
+<section class="numbers" id="numbers" data-reel="The numbers">
+  <div class="container">
+    <h2 class="section-head reveal">The day in six tickets</h2>
+    <p class="section-sub reveal" style="--d:80ms">Every number here comes from a story above. The heavy ones stay in their stories.</p>
+    <ul class="tickets">
+      <li class="ticket ticket--a reveal">
+        <div class="ticket__main"><b class="num">$180M</b><p>Doomsday’s first day in North American cinemas. A record.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 001</span></div>
+      </li>
+      <li class="ticket ticket--b reveal" style="--d:70ms">
+        <div class="ticket__main"><b class="num">70,000</b><p>Police officers France put on the streets for the protests.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 002</span></div>
+      </li>
+      <li class="ticket ticket--c reveal" style="--d:140ms">
+        <div class="ticket__main"><b class="num">$2.07T</b><p>What the stock market says Anthropic is worth.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 003</span></div>
+      </li>
+      <li class="ticket ticket--c reveal">
+        <div class="ticket__main"><b class="num">98 to 1</b><p>The Senate vote to override the president’s veto.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 004</span></div>
+      </li>
+      <li class="ticket ticket--a reveal" style="--d:70ms">
+        <div class="ticket__main"><b class="num">3 days</b><p>Wall Street’s winning streak, its best since April 2025.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 005</span></div>
+      </li>
+      <li class="ticket ticket--b reveal" style="--d:140ms">
+        <div class="ticket__main"><b class="num">$47,300</b><p>Roughly where bitcoin traded on Saturday, after a 7% jump in a day.</p></div>
+        <div class="ticket__stub" aria-hidden="true"><span>Admit one</span><span class="num">No. 006</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================= TRENDING ======================= -->
+<section class="trending in-booth" id="trending" data-reel="Trending">
+  <div class="searchlights" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="container">
+    <h2 class="section-head reveal">What the crowd was shouting about</h2>
+    <p class="section-sub reveal" style="--d:80ms">The loudest conversations online on Saturday, as far as reporters and counters could measure them.</p>
+
+    <div class="buzz">
+      <article class="buzz__item buzz__item--big reveal" id="declaude">
+        <p class="buzz__where">On X and Hacker News</p>
+        <h3>#DeClaude</h3>
+        <p>Developers and researchers posted their cancelled Claude subscriptions under one hashtag, angry about the new research block. AI scientist Yann LeCun summed up the mood in three words: “Time to declaude.” One rough count found more than 4,000 posts on X on Saturday alone.</p>
+        <p>By Sunday morning the top story on Hacker News was a free tool that lets websites block Anthropic’s traffic.</p>
+        <p class="story__src">Sources: <a href="https://www.trendingtopics.eu/declaude-anthropic-ai-research-backlash/">Trending Topics</a>, <a href="https://technewsreel.com/software-and-development/developer-releases-robotic-tool-to-block-anthropic-traffic">TechNewsReel</a></p>
+      </article>
+
+      <article class="buzz__item reveal" style="--d:100ms" id="chalamet">
+        <p class="buzz__where">On TV, then everywhere</p>
+        <h3>Timothée Chalamet swears at AI on live television</h3>
+        <p>Hosting Saturday Night Live, the actor used the goodbye at the end of the show to ask people in power to put limits on AI. He admitted he is no expert, and he used a word TV does not like. Senators Chuck Schumer and Elizabeth Warren cheered him on. Plenty of people online told him to stick to acting.</p>
+        <p class="story__src">Sources: <a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">TechCrunch</a>, <a href="https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/">Variety</a></p>
+      </article>
+
+      <article class="buzz__item reveal" style="--d:200ms" id="grade">
+        <p class="buzz__where">On film forums</p>
+        <h3>A record crowd, and it still got a B</h3>
+        <p>Fans argued all day about Doomsday. The common complaints, by one outlet’s reading of Reddit: too rushed, too crowded, and an ending that mostly sets up the next film. Still, 84% of audience reviewers on Rotten Tomatoes liked it.</p>
+        <p class="story__src">Sources: <a href="https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-reviews-movie-gets-lowest-rotten-tomatoes-score-in-mcu-history-110555098.html">Yahoo Entertainment</a>, <a href="https://comicbook.com/movies/news/avengers-doomsday-debuts-with-second-lowest-cinemascore-in-the-mcu/">ComicBook.com</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= COMING ATTRACTIONS ======================= -->
+<section class="coming" id="coming" data-reel="Coming attractions">
+  <div class="container">
+    <div class="band reveal">
+      <p>The following previews have been approved for</p>
+      <h2>all audiences who like to know what happens next</h2>
+    </div>
+    <ol class="trailers">
+      <li class="reveal">
+        <p class="trailers__when">Overnight into Sunday</p>
+        <h3>The Senate votes on AI chip exports</h3>
+        <p>A package of bills to stop advanced chips reaching China passed in the small hours. Full story on tomorrow’s page.</p>
+      </li>
+      <li class="reveal" style="--d:80ms">
+        <p class="trailers__when">Sunday</p>
+        <h3>Starship tries for flight 16</h3>
+        <p>SpaceX’s giant rocket is on the pad in Texas.</p>
+      </li>
+      <li class="reveal" style="--d:160ms">
+        <p class="trailers__when">Sunday</p>
+        <h3>A big poll on AI fears</h3>
+        <p>The Washington Post and Ipsos asked Americans how worried they are. The actor may have company.</p>
+      </li>
+      <li class="reveal" style="--d:240ms">
+        <p class="trailers__when">Monday</p>
+        <h3>Anthropic joins the Nasdaq-100</h3>
+        <p>Index funds have to buy. Everyone else gets to watch.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= THE END ======================= -->
+<section class="the-end in-booth" id="the-end" data-reel="The conclusion">
+  <div class="container">
+    <header class="end-head reveal">
+      <p class="end-head__fin" aria-hidden="true">The end</p>
+      <h2>So what was Saturday really about?</h2>
+    </header>
+
+    <div class="conclusion">
+      <p class="reveal"><b>Money and movies had a great day.</b> A film sold more tickets in a day than any before it. Stocks rose for the third day in a row. An AI company that was not even on the stock market five weeks ago is now worth two trillion dollars.</p>
+      <p class="reveal" style="--d:80ms"><b>Underneath, people were nervous.</b> The same AI company set off a boycott among the people who use it most. An actor used live TV to ask for AI rules. France filled its streets with police because life costs too much. And Congress told a president no, almost all together.</p>
+      <p class="reveal" style="--d:160ms"><b>The heavy news did not stop for popcorn.</b> Ebola is still spreading where Congo is still fighting. Serbia is counting its dead and waiting for answers. Ukraine got its prisoners back, not its peace.</p>
+      <p class="conclusion__line reveal" style="--d:240ms">Saturday in one line: the crowd showed up for the blockbuster and stayed for the argument about who gets to control what comes next.</p>
+    </div>
+
+    <div class="credits reveal" id="credits">
+      <div class="credits__window">
+        <div class="credits__roll" id="credits-roll">
+          <p class="credits__h">Cast, in order of appearance</p>
+          <dl>
+            <div><dt>The box office</dt><dd>Avengers: Doomsday</dd></div>
+            <div><dt>The comeback kid</dt><dd>The S&amp;P 500</dd></div>
+            <div><dt>The two-trillion-dollar newcomer</dt><dd>Anthropic</dd></div>
+            <div><dt>The crowd outside</dt><dd>The people of France</dd></div>
+            <div><dt>The rare moment of agreement</dt><dd>The United States Congress</dd></div>
+            <div><dt>The surprise cameo</dt><dd>Timothée Chalamet</dd></div>
+            <div><dt>The voice of reason</dt><dd>Tedros Adhanom Ghebreyesus</dd></div>
+            <div><dt>The hashtag</dt><dd>#DeClaude</dd></div>
+          </dl>
+          <p class="credits__h">Crew</p>
+          <dl>
+            <div><dt>Reporting</dt><dd>The newsrooms listed below</dd></div>
+            <div><dt>Summary and jokes</dt><dd>One Day Late</dd></div>
+            <div><dt>Catering</dt><dd>One very large popcorn</dd></div>
+          </dl>
+          <p class="credits__small">No index funds were harmed in the making of this page. Monday may be different.</p>
+        </div>
+      </div>
+      <div class="credits__ctrl">
+        <button class="btn btn--ghost" id="credits-toggle" type="button" aria-pressed="false">Pause the credits</button>
+        <button class="btn btn--primary" id="post-credits-btn" type="button" aria-expanded="false" aria-controls="post-credits">Stay for the post-credits scene</button>
+      </div>
+      <div class="post-credits" id="post-credits" hidden>
+        <p class="post-credits__slug">Monday morning. A trading floor.</p>
+        <p>An index fund manager stares at an order to buy $18.7 billion of a single stock before lunch. She puts down her coffee. “We are going to need a bigger basket.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= SOURCES ======================= -->
+<footer class="lobby in-booth" data-reel="Sources">
+  <div class="container lobby__in">
+    <div class="lobby__lead">
+      <p class="wordmark wordmark--big">One Day Late</p>
+      <p>Yesterday’s news in plain words, one page a day, each with its own design.</p>
+      <nav class="day-nav" id="day-nav" data-date="2026-12-19" aria-label="Other days">
+        <a class="btn btn--ghost" href="../../index.html">All days</a>
+      </nav>
+    </div>
+    <div class="lobby__sources">
+      <h2>Where this came from</h2>
+      <div class="lobby__cols">
+        <div><h3>World</h3><p>Al Jazeera, Associated Press, ABC Australia, Radio Free Europe, The Hill, Washington Post, UN News, Kyiv Post</p></div>
+        <div><h3>Politics</h3><p>CBS News, Al Jazeera, The Hill, NBC News</p></div>
+        <div><h3>Markets</h3><p>Yahoo Finance, Closing Look, The Company Chronicle, InvestingLive, Bitcoin.com News</p></div>
+        <div><h3>Tech and AI</h3><p>Anthropic, The Decoder, Gizmodo, TechCrunch, AI Weekly</p></div>
+        <div><h3>Film and sport</h3><p>Variety, The Hollywood Reporter, ComicBook.com, Yahoo Entertainment, The Canadian Press</p></div>
+        <div><h3>Trending</h3><p>Trending Topics, TechNewsReel, Hacker News, Variety</p></div>
+      </div>
+      <p class="lobby__note">Each story links to its sources. Where sources disagreed, we said so. The summary and jokes were written with Claude, an AI model made by Anthropic, a company that appears on this page. Read those parts with that in mind.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../../days.js"></script>
+<script src="../../shared/nav.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

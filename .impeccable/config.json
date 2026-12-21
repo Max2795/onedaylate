@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "days/2026-12-19/index.html"
+        ],
+        "createdAt": "2026-12-21T04:01:04.156Z",
+        "reason": "A stock ticker tape is the point of the Markets reel: it is decorative (aria-hidden), pauses on hover, stops under reduced motion, and every figure is repeated in the board and stories below."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-21T04:01:04.238Z",
+        "reason": "False positive: the desks section has 64px of padding under its top rule; the detector did not resolve the spacing token."
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "days/2026-12-20/index.html"
+        ],
+        "createdAt": "2026-12-21T04:28:44.114Z",
+        "reason": "The glowing elements are lamps: two brake lights on the road and a traffic light. Their glow is the light they emit when on, not decoration on a dark card."
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "days/2026-12-20/index.html"
+        ],
+        "createdAt": "2026-12-21T04:28:44.209Z",
+        "reason": "Road furniture: the red and white barrier arm and the dashed lane markings are striped in real life; the lane dashes are what brakes to a stop with the speedometer."
+      }
+    ]
+  }
+}
