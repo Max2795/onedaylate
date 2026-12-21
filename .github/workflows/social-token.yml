@@ -1,0 +1,36 @@
+name: Renew the Instagram token
+
+# An Instagram access token lasts 60 days. This renews it twice a month and saves
+# the new one as the IG_ACCESS_TOKEN secret. Saving a secret needs a GitHub token
+# with permission to edit this repository's secrets, kept as SECRETS_PAT.
+# Without IG_ACCESS_TOKEN or SECRETS_PAT this does nothing.
+on:
+  schedule:
+    - cron: '17 6 1,15 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renew and save
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ] || [ -z "$GH_TOKEN" ]; then
+            echo "IG_ACCESS_TOKEN or SECRETS_PAT is not set, nothing to do"; exit 0
+          fi
+          RES=$(curl -sS --get "https://graph.instagram.com/refresh_access_token" \
+            --data-urlencode "grant_type=ig_refresh_token" \
+            --data-urlencode "access_token=$IG_ACCESS_TOKEN")
+          NEW=$(echo "$RES" | jq -r '.access_token // empty')
+          if [ -z "$NEW" ]; then
+            echo "Renewal failed: $(echo "$RES" | jq -c '.error // .')"; exit 1
+          fi
+          echo "::add-mask::$NEW"
+          gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW"
+          echo "Renewed, valid for $(( $(echo "$RES" | jq -r '.expires_in') / 86400 )) days"

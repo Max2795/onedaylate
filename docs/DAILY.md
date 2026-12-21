@@ -26,8 +26,9 @@ One page per day, about the day before. Each page is self-contained in
    the root `index.html` (the `latest-btn` link, the `leaf-day` block and the
    first item of the `wall` list) to the new day: that is what shows when
    scripts are off.
-5. **Make its share card.** After registering the day, run
-   `bash scripts/make-og.sh YYYY-MM-DD` and look at `days/YYYY-MM-DD/og.png`.
+5. **Make its share cards.** After registering the day, run
+   `bash scripts/make-og.sh YYYY-MM-DD` and look at `days/YYYY-MM-DD/og.png`
+   (links and X) and `days/YYYY-MM-DD/ig.jpg` (Instagram, 1080 x 1350).
 6. **Check it.** Open the page at desktop and phone width, with reduced
    motion on, and confirm every source link is right.
 
@@ -68,3 +69,30 @@ Statistics (GoatCounter) and the sign-up form (Buttondown) are switched on in
 `shared/site.js`: fill in the account names there. The site-wide share
 image `og.png` is rendered from `docs/og-card.html` with headless Chrome at
 1200 x 630.
+
+## Social posts
+
+After every deploy `.github/workflows/social.yml` runs
+`scripts/post-social.mjs`. It waits until the new page and its card are live,
+then posts the day to X (text, `og.png`, link) and Instagram (`ig.jpg`,
+caption). Posted days are recorded in `.github/social-posted.json`, so a day
+is never posted twice. Only days from the last three days are posted, and the
+first run on a platform posts just the newest day. To see the captions without
+sending anything: `node scripts/post-social.mjs --dry-run`.
+
+Each platform is off until its secrets are set in the repository on GitHub
+(Settings, Secrets and variables, Actions):
+
+- **X:** `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`.
+  From an app at developer.x.com with Read and write permission; generate the
+  access token and secret after setting that permission.
+- **Instagram:** `IG_USER_ID`, `IG_ACCESS_TOKEN`. The account must be a
+  professional one (Business or Creator). From an app at developers.facebook.com
+  with the Instagram API with Instagram Login and the
+  `instagram_business_content_publish` permission; use a long-lived token.
+- **Renewing the Instagram token:** it lasts 60 days.
+  `.github/workflows/social-token.yml` renews it on the 1st and 15th of each
+  month if `SECRETS_PAT` is set: a fine-grained GitHub token for this
+  repository only, with Secrets set to Read and write.
+
+To post again by hand, run the workflow from the Actions tab.
