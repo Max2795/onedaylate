@@ -39,8 +39,6 @@ One page per day, about the day before. Each page is self-contained in
   stories are told straight and set in calmer styling.
 - No invented numbers or quotes. If sources disagree, say so.
 - Markets are closed at weekends: use Friday's close and say so.
-- When a story is about Anthropic or Claude, say plainly that the page is
-  written with Claude.
 
 ## The desks
 

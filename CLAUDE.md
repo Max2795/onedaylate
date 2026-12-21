@@ -55,8 +55,6 @@ open `http://localhost:4173`.
 - Summaries in our own words. At most one short direct quote per page.
   No outlet logos or photos. Every story links to its sources.
 - Markets are closed at weekends: use Friday's close and say so.
-- When a page covers Anthropic or Claude, keep the note in the sources block
-  that the text is written with Claude.
 - Copy: no en dashes, typographic quotes, no labels in tracked capitals.
 
 ## Decisions already made

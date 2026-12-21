@@ -19,5 +19,15 @@ window.DAYS = [
     colors: { paper: 'oklch(25% 0.092 21)', ink: 'oklch(95.5% 0.05 93)', accent: 'oklch(84% 0.155 84)' },
     font: 'Antonio',
     fontCss: 'https://fonts.googleapis.com/css2?family=Antonio:wght@700&display=swap'
+  },
+  {
+    date: '2026-12-18',
+    title: 'The day everyone wanted the receipts',
+    theme: 'Receipts',
+    teaser: 'Three lawsuits ask for the Epstein files, Wall Street closes a record $7.6 trillion expiry, and Anthropic rewrites its small print.',
+    path: 'days/2026-12-18/',
+    colors: { paper: 'oklch(43% 0.14 262)', ink: 'oklch(98.5% 0.004 250)', accent: 'oklch(89% 0.06 5)' },
+    font: 'Doto',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Doto:wght,ROND@900,100&display=swap'
   }
 ];
