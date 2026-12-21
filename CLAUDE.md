@@ -34,15 +34,47 @@ open `http://localhost:4173`.
 ## Every new day
 
 1. Research the day before across all desks; note where sources disagree.
-2. Pick a visual world that fits the day. It must not repeat a recent theme,
-   palette or typeface (check `days.js`). Rich, detailed animation is the point
-   of the site, always with a reduced-motion fallback and content visible
-   without scripts.
-3. Required parts: opening, the day in brief, the desks, Trending, numbers,
-   **conclusion last**, then sources with links.
+2. Find a concept for the day, not only a look (see "Every page is different"
+   below). It must not repeat a recent concept, page shape, palette or
+   typeface (check `days.js` and the last three pages).
+3. Required content: every desk, Trending, the key numbers, **the conclusion
+   last**, then sources with links. The shape that holds them is free.
 4. Add the entry at the top of `days.js`, and update the plain fallback markup
    in `index.html` (`latest-btn`, `leaf-day`, first `wall` item).
 5. Check at desktop and phone width (no sideways scroll, no console errors).
+
+## Reading comes first
+
+The design never gets in the way of the news (owner's rule, 21 Dec 2026).
+
+- Body text is at least 18px, with strong contrast against a calm background,
+  and lines of about 60 to 75 characters.
+- Text never sits over a busy or moving background, and no animation hides,
+  delays or moves text that someone is reading. It can all be read at once.
+- Display type and effects belong to headings and decoration, not to
+  paragraphs.
+- Ask at the end: could someone read the whole page quickly on a phone
+  without waiting for anything? If not, simplify.
+
+## Every page is different
+
+Pages must differ in concept and structure, not only in colour and animation
+(owner's rule, 21 Dec 2026). There are no fixed design rules: invent something
+new that fits the news.
+
+- Change the shape of the page, not just its skin. The day could be a front
+  page, a single long read, a timeline by the hour, a letter, a Q and A, a
+  ticker, a field notebook, a map, a programme, a report card, a set of
+  cards, and so on. Pick what fits the story, and never the same shape as the
+  last few days.
+- The opening, "the day in brief", the desks, Trending and the numbers do not
+  need their own fixed sections or that order. They can be woven together or
+  told another way, as long as the content is there and the conclusion comes
+  last.
+- Motion is a choice made per day, not a requirement. Some days have no
+  animation at all and are very plain; some are quiet; some go all in. Vary
+  it across days. Any motion has a reduced-motion fallback, and the content
+  is visible without scripts.
 
 ## Writing rules
 

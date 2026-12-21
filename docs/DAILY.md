@@ -7,14 +7,17 @@ One page per day, about the day before. Each page is self-contained in
 
 1. **Research yesterday.** Search each desk below for the date. Keep only
    what happened or was reported that day. Note where sources disagree.
-2. **Pick the theme.** Find the story or mood that defined the day and choose
-   a visual world that fits it (19 Dec 2026: a record film opening, so a movie
-   palace). Check `days.js` so it does not repeat a recent theme, palette or
-   typeface.
+2. **Pick the concept.** Find the story or mood that defined the day and
+   choose a concept for the whole page that fits it: its shape, its look and
+   how much it moves (19 Dec 2026: a record film opening, so a movie palace).
+   Read "Reading comes first" and "Every page is different" in `CLAUDE.md`.
+   Check `days.js` and the last three pages so the concept, page shape,
+   palette and typeface do not repeat. Some days need no animation at all.
 3. **Write the page** in `days/YYYY-MM-DD/` (own `index.html`, CSS, JS).
-   Required parts: opening, the day in brief, World, Politics, Markets,
-   Tech and AI, culture/sport/science as the day warrants, Trending, numbers,
-   **conclusion last**, then sources. Copy the footer `day-nav` block and the
+   Required content: World, Politics, Markets, Tech and AI,
+   culture/sport/science as the day warrants, Trending, the key numbers,
+   **conclusion last**, then sources. The sections, their order (apart from
+   the conclusion and sources) and their form are free. Copy the footer `day-nav` block and the
    shared scripts from an earlier day. Copy the head tags too (icon,
    share tags, `og:url` and `canonical` set to
    `https://onedaylate.com/days/YYYY-MM-DD/`, `og:image` set to

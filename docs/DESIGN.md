@@ -10,8 +10,9 @@ and whatever was trending on Reddit, X and similar places. Written in English,
 in plain language anyone can follow, with humor where it fits.
 
 What makes it special: **every page has its own design**, chosen to match the
-theme of that day's news, with rich, detailed animation. Every page ends with
-a conclusion.
+theme of that day's news. Pages differ in concept and structure, not only in
+look: some are plain and still, some are full of animation. Reading always
+comes first. Every page ends with a conclusion.
 
 ## Goals
 
@@ -54,16 +55,19 @@ docs/DESIGN.md          this file
 docs/DAILY.md           how to add a day; the source list
 ```
 
-## Required parts of every day page
+## Required content of every day page
 
-1. Opening that sets the day's theme.
-2. The day in brief (top stories at a glance).
-3. Sections: World, Politics, Markets, Tech & AI, Culture/Sport/Science as
-   the day warrants.
-4. Trending: what people were talking about online.
-5. Numbers of the day.
-6. **Conclusion** (always last before sources).
-7. Sources.
+Updated 21 Dec 2026: this is content to cover, not a fixed section order.
+The page's shape is chosen per day (see "Every page is different" in
+`CLAUDE.md`).
+
+- An opening that sets the day's theme, and the top stories at a glance.
+- World, Politics, Markets, Tech and AI, Culture/Sport/Science as the day
+  warrants.
+- Trending: what people were talking about online.
+- The day's key numbers.
+- **Conclusion** (always last before sources).
+- Sources.
 
 All motion respects `prefers-reduced-motion`. Pages work on phones.
 
