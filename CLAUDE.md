@@ -54,7 +54,7 @@ two flat, text-only test pages were rejected as a drop in quality).
 - The first screen is a built scene, drawn in code with depth, light, material
   and detail, that a visitor would want to show someone. The scene returns in
   new forms further down; it does not end after the first screen.
-- The bar is the pages of 18, 19 and 20 December 2026. Open them and match
+- The bar is the pages of 17, 18, 19 and 20 December 2026. Open them and match
   their level of craft and detail, or beat it. A simple page is still a
   finished picture, never a styled document.
 - Motion tells something about the story (a needle brakes, a till prints).

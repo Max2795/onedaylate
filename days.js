@@ -29,5 +29,15 @@ window.DAYS = [
     colors: { paper: 'oklch(43% 0.14 262)', ink: 'oklch(98.5% 0.004 250)', accent: 'oklch(89% 0.06 5)' },
     font: 'Doto',
     fontCss: 'https://fonts.googleapis.com/css2?family=Doto:wght,ROND@900,100&display=swap'
+  },
+  {
+    date: '2026-12-17',
+    title: 'Nobody got the last word',
+    theme: 'Overruled',
+    teaser: 'Congress overturns a veto in less than a day, Europe fines TikTok €1.91 billion, and Wall Street has its second-best day of the year.',
+    path: 'days/2026-12-17/',
+    colors: { paper: 'oklch(79% 0.112 46)', ink: 'oklch(19.5% 0.034 226)', accent: 'oklch(60% 0.2 33)' },
+    font: 'Texturina',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Texturina:opsz,wght@12..72,800&display=swap'
   }
 ];

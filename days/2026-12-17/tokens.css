@@ -1,0 +1,37 @@
+:root {
+  /* scale */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.875rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lg: 1.3125rem;
+  --text-h3: clamp(1.75rem, 1.2vw + 1.2rem, 2.375rem); --text-h2: clamp(2.125rem, 2.4vw + 1.2rem, 3.25rem); --text-h2-l: clamp(2.5rem, 3.6vw + 1.1rem, 4.25rem);
+  --text-display: clamp(3.9rem, 8.9vw, 7.4rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --house: 1240px; --shaft: 84px; --wall: 16px; --pad: 44px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-tooltip: 600;
+  --radius-card: 5px; --radius-pill: 999px;
+
+  /* the evening outside */
+  --sky-1: oklch(69% 0.142 33); --sky-2: oklch(79% 0.112 46); --sky-3: oklch(90% 0.066 70);
+  --night-1: oklch(46% 0.085 350); --night-2: oklch(27% 0.05 260); --night-3: oklch(17% 0.03 250); --predawn: oklch(40% 0.06 262);
+  --earth-1: oklch(33% 0.035 45); --earth-2: oklch(26% 0.03 42); --earth-3: oklch(20% 0.024 40);
+
+  /* the building */
+  --marble-1: oklch(97.5% 0.008 70); --marble-2: oklch(92% 0.014 62); --marble-3: oklch(83% 0.024 52); --marble-4: oklch(70% 0.036 45); --marble-5: oklch(55% 0.04 40);
+  --cut: oklch(60% 0.2 33); --cut-2: oklch(53% 0.19 31); --cut-3: oklch(43% 0.15 30);
+  --petrol-1: oklch(58% 0.07 212); --petrol-2: oklch(45% 0.066 215); --petrol-3: oklch(35% 0.055 218); --petrol-4: oklch(27% 0.044 222); --petrol-5: oklch(19.5% 0.034 226);
+  --walnut-1: oklch(63% 0.09 58); --walnut-2: oklch(51% 0.09 52); --walnut-3: oklch(40% 0.076 47); --walnut-4: oklch(30% 0.056 42); --walnut-5: oklch(22% 0.038 40);
+  --plaster: oklch(95.5% 0.012 215); --plaster-2: oklch(90% 0.02 214); --plaster-3: oklch(83% 0.028 214);
+  --blush: oklch(90.5% 0.042 38); --blush-2: oklch(85% 0.056 38); --blush-3: oklch(76% 0.08 36);
+  --lamp: oklch(94% 0.085 88); --lamp-2: oklch(84% 0.13 74);
+  --yes: oklch(87% 0.155 163); --yes-2: oklch(63% 0.125 165); --no: oklch(68% 0.21 32); --seat-off: oklch(37% 0.058 45);
+  --steel: oklch(70% 0.018 225); --steel-2: oklch(52% 0.022 225); --steel-3: oklch(38% 0.022 225);
+
+  /* roles */
+  --color-paper: var(--plaster); --color-paper-2: var(--plaster-2); --color-paper-3: var(--marble-1);
+  --color-ink: oklch(23% 0.042 226); --color-ink-2: oklch(34% 0.045 222); --color-muted: oklch(42% 0.04 220);
+  --color-rule: oklch(74% 0.03 214);
+  --color-accent: var(--cut); --color-accent-ink: var(--marble-1); --color-focus: oklch(50% 0.19 31);
+  --color-light: oklch(95% 0.014 200); --color-light-2: oklch(86% 0.024 205);
+  --font-display: "Texturina", Georgia, serif; --font-body: "Public Sans", system-ui, sans-serif;
+  --tracking-display: -0.025em;
+}
