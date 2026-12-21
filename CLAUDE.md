@@ -34,47 +34,57 @@ open `http://localhost:4173`.
 ## Every new day
 
 1. Research the day before across all desks; note where sources disagree.
-2. Find a concept for the day, not only a look (see "Every page is different"
-   below). It must not repeat a recent concept, page shape, palette or
-   typeface (check `days.js` and the last three pages).
+2. Find the world the day is set in (see "Every page is a world" below) and
+   a page shape that follows from it. Neither may repeat a recent page, and
+   nor may the palette or typeface (check `days.js` and the last three pages).
 3. Required content: every desk, Trending, the key numbers, **the conclusion
    last**, then sources with links. The shape that holds them is free.
 4. Add the entry at the top of `days.js`, and update the plain fallback markup
    in `index.html` (`latest-btn`, `leaf-day`, first `wall` item).
 5. Check at desktop and phone width (no sideways scroll, no console errors).
 
-## Reading comes first
+## Every page is a world
 
-The design never gets in the way of the news (owner's rule, 21 Dec 2026).
+This is what makes the site worth opening (owner's rule, 21 Dec 2026, after
+two flat, text-only test pages were rejected as a drop in quality).
 
-- Body text is at least 18px, with strong contrast against a calm background,
-  and lines of about 60 to 75 characters.
-- Text never sits over a busy or moving background, and no animation hides,
-  delays or moves text that someone is reading. It can all be read at once.
-- Display type and effects belong to headings and decoration, not to
-  paragraphs.
-- Ask at the end: could someone read the whole page quickly on a phone
-  without waiting for anything? If not, simplify.
+- Each page is set in a concrete place or object taken from the day's news: a
+  picture house, a shop till, a road. Something you can draw, not an abstract
+  idea such as "second opinions", and not typography alone.
+- The first screen is a built scene, drawn in code with depth, light, material
+  and detail, that a visitor would want to show someone. The scene returns in
+  new forms further down; it does not end after the first screen.
+- The bar is the pages of 18, 19 and 20 December 2026. Open them and match
+  their level of craft and detail, or beat it. A simple page is still a
+  finished picture, never a styled document.
+- Motion tells something about the story (a needle brakes, a till prints).
+  Give most pages a real animated moment, and something to press or play with
+  where it fits. The amount varies by day; a fully still page is a rare
+  choice, made only when the story asks for stillness.
 
-## Every page is different
+## Every page is built differently
 
-Pages must differ in concept and structure, not only in colour and animation
-(owner's rule, 21 Dec 2026). There are no fixed design rules: invent something
-new that fits the news.
+Pages must also differ in structure, not only in colour and animation (owner's
+rule, 21 Dec 2026). The first pages all used one skeleton: hero with a prop,
+one section per desk with a grid of cards, six numbers, trending, what is
+next, conclusion. Do not repeat it.
 
-- Change the shape of the page, not just its skin. The day could be a front
-  page, a single long read, a timeline by the hour, a letter, a Q and A, a
-  ticker, a field notebook, a map, a programme, a report card, a set of
-  cards, and so on. Pick what fits the story, and never the same shape as the
-  last few days.
-- The opening, "the day in brief", the desks, Trending and the numbers do not
-  need their own fixed sections or that order. They can be woven together or
-  told another way, as long as the content is there and the conclusion comes
-  last.
-- Motion is a choice made per day, not a requirement. Some days have no
-  animation at all and are very plain; some are quiet; some go all in. Vary
-  it across days. Any motion has a reduced-motion fallback, and the content
-  is visible without scripts.
+- Let the world decide how the reader moves through the day: rooms, stops, a
+  ledger, a map, hours on a clock, a programme, a letter, and so on.
+- The brief, the desks, Trending and the numbers can be woven together in any
+  order, as long as the content is there and the conclusion comes last.
+- Never repeat the shape, world, palette or typeface of the last few days.
+
+## Easy to read
+
+The scene surrounds the text and never gets in its way.
+
+- Body text is 18px or more, with strong contrast on a calm patch of
+  background. Rich surfaces and moving things live around paragraphs, not
+  under them.
+- No animation makes anyone wait for the text.
+- Any motion has a reduced-motion fallback, and the content is visible
+  without scripts.
 
 ## Writing rules
 

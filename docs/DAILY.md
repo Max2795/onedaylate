@@ -10,9 +10,10 @@ One page per day, about the day before. Each page is self-contained in
 2. **Pick the concept.** Find the story or mood that defined the day and
    choose a concept for the whole page that fits it: its shape, its look and
    how much it moves (19 Dec 2026: a record film opening, so a movie palace).
-   Read "Reading comes first" and "Every page is different" in `CLAUDE.md`.
-   Check `days.js` and the last three pages so the concept, page shape,
-   palette and typeface do not repeat. Some days need no animation at all.
+   Read "Every page is a world", "Every page is built differently" and "Easy
+   to read" in `CLAUDE.md`. Check `days.js` and the last three pages so the
+   world, page shape, palette and typeface do not repeat, and so the new page
+   is at least as rich and finished as they are.
 3. **Write the page** in `days/YYYY-MM-DD/` (own `index.html`, CSS, JS).
    Required content: World, Politics, Markets, Tech and AI,
    culture/sport/science as the day warrants, Trending, the key numbers,
