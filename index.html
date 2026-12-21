@@ -17,6 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://onedaylate.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="One Day Late" href="https://onedaylate.com/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Unbounded:wght@500..900&display=swap">
@@ -125,11 +126,25 @@ html.js .wall--ready > li.in { opacity: 1; transform: none; transition: opacity 
 .desks th { width: 11rem; font-weight: 800; padding-right: var(--space-lg); color: var(--color-accent); }
 .desks td { color: var(--color-ink-2); }
 
+/* sign-up: the morning paper on your doorstep */
+.sub { margin-block: 0 var(--space-3xl); padding: var(--space-2xl) var(--space-xl); border-radius: calc(var(--radius) * 2); background: linear-gradient(120deg, var(--color-paper-2), color-mix(in oklab, var(--color-sun) 18%, var(--color-paper-2))); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-xl) var(--gap-columns); align-items: center; }
+.sub[hidden] { display: none; }
+.sub h2 { font-size: var(--text-section); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+.sub__lead { margin-top: var(--space-md); color: var(--color-ink-2); max-width: 40ch; }
+.sub__form { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.sub__form label { flex: 1 0 100%; font-size: var(--text-sm); font-weight: 700; }
+.sub__form input { flex: 1 1 16rem; min-width: 0; min-height: 52px; padding: 0 var(--space-md); border: 2px solid color-mix(in oklab, var(--color-ink) 35%, transparent); border-radius: var(--radius); background: var(--color-paper-3); color: var(--color-ink); caret-color: var(--color-accent); font: inherit; transition: border-color 220ms var(--ease-out); }
+.sub__form input::placeholder { color: var(--color-muted); }
+.sub__form input:hover { border-color: color-mix(in oklab, var(--color-ink) 60%, transparent); }
+.sub__form input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.sub__form input:user-invalid { border-color: var(--color-leaf-red); }
+.sub__note { flex: 1 0 100%; font-size: var(--text-xs); color: var(--color-muted); }
+
 .foot { border-top: 1px solid var(--color-rule); padding-block: var(--space-lg) var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); display: flex; justify-content: space-between; gap: var(--space-lg); flex-wrap: wrap; }
 
 @media (max-width: 60rem) {
   :root { --gutter: 24px; }
-  .hero__in, .desks { grid-template-columns: minmax(0, 1fr); }
+  .hero__in, .desks, .sub { grid-template-columns: minmax(0, 1fr); }
   .pad { justify-self: start; }
   .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sun { right: -20%; bottom: -12%; width: 90vw; }
@@ -140,13 +155,14 @@ html.js .wall--ready > li.in { opacity: 1; transform: none; transition: opacity 
   .wall { grid-template-columns: minmax(0, 1fr); }
   .poster { aspect-ratio: auto; min-height: 420px; }
   .desks th { width: 7.5rem; }
+  .sub { padding: var(--space-xl) var(--space-lg); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   html.js .leaf--today { display: none; animation: none; }
   html.js .sun { animation: none; }
   html.js .wall--ready > li { opacity: 1; transform: none; }
-  .leaf--day, .btn, .poster, .poster::after { transition-duration: 0.01ms; }
+  .leaf--day, .btn, .poster, .poster::after, .sub__form input { transition-duration: 0.01ms; }
 }
 </style>
 <script>document.documentElement.classList.add('js');</script>
@@ -203,6 +219,20 @@ html.js .wall--ready > li.in { opacity: 1; transform: none; transition: opacity 
     </ol>
   </section>
 
+  <section class="sub" id="subscribe" hidden>
+    <div>
+      <h2>Get each page by email</h2>
+      <p class="sub__lead">One short email the morning a new page goes up. Nothing else.</p>
+    </div>
+    <form class="sub__form" method="post" target="_blank">
+      <label for="sub-email">Your email</label>
+      <input id="sub-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+      <input type="hidden" name="embed" value="1">
+      <button class="btn btn--primary" type="submit">Subscribe</button>
+      <p class="sub__note">You will get one email to confirm. Unsubscribe with one click in any email.</p>
+    </form>
+  </section>
+
   <section class="desks" id="topics">
     <div class="desks__lead">
       <h2>What every page covers</h2>
@@ -227,6 +257,7 @@ html.js .wall--ready > li.in { opacity: 1; transform: none; transition: opacity 
 </div>
 
 <script src="days.js"></script>
+<script src="shared/site.js"></script>
 <script>
 (() => {
   const days = window.DAYS || [];

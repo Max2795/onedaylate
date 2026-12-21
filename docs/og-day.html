@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Day share card source</title>
+<!-- Source for days/YYYY-MM-DD/og.png (1200 x 630). Open as og-day.html?date=YYYY-MM-DD; scripts/make-og.sh renders it. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Unbounded:wght@800&display=block">
+<style>
+:root { --p: #222; --i: #fff; --a: #fff; --f: "Unbounded", sans-serif; --mark: "Unbounded", sans-serif; --body: "Schibsted Grotesk", sans-serif; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: var(--p); color: var(--i); font-family: var(--body); position: relative; }
+.frame { position: absolute; inset: 36px; border: 3px solid color-mix(in oklab, var(--i) 30%, transparent); border-radius: 18px; }
+.num { position: absolute; right: 84px; top: 50%; transform: translateY(-50%); white-space: nowrap; font-family: var(--f); font-weight: 900; font-size: 470px; line-height: 1; color: var(--a); opacity: 0.95; letter-spacing: -0.04em; }
+.in { position: absolute; left: 84px; top: 84px; bottom: 84px; width: 620px; display: flex; flex-direction: column; }
+.date { font-size: 30px; font-weight: 600; }
+h1 { margin: auto 0 0; font-family: var(--f); font-weight: 900; font-size: 70px; line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; }
+.foot { margin-top: 34px; display: flex; gap: 28px; align-items: baseline; font-size: 26px; }
+.mark { font-family: var(--mark); font-weight: 800; white-space: nowrap; }
+.theme { opacity: 0.8; }
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<div class="num" id="num"></div>
+<div class="in">
+  <div class="date" id="date"></div>
+  <h1 id="title"></h1>
+  <div class="foot"><span class="mark">One Day Late</span><span class="theme" id="theme"></span></div>
+</div>
+<script src="../days.js"></script>
+<script>
+const date = new URLSearchParams(location.search).get('date');
+const d = (window.DAYS || []).find((x) => x.date === date) || window.DAYS[0];
+const dt = new Date(d.date + 'T12:00:00');
+const r = document.documentElement.style;
+r.setProperty('--p', d.colors.paper); r.setProperty('--i', d.colors.ink); r.setProperty('--a', d.colors.accent);
+if (d.font) r.setProperty('--f', '"' + d.font + '", sans-serif');
+if (d.fontCss) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = d.fontCss.replace('display=swap', 'display=block'); document.head.append(l); }
+document.getElementById('num').textContent = dt.getDate();
+document.getElementById('date').textContent = dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+document.getElementById('title').textContent = d.title;
+document.getElementById('theme').textContent = 'Design of the day: ' + d.theme;
+// fit: the number into 380 x 470, the title into 620 x 250, once fonts are in
+const fit = () => {
+  const n = document.getElementById('num'), t = document.getElementById('title');
+  let s = 470; n.style.fontSize = s + 'px';
+  while ((n.offsetWidth > 380 || n.offsetHeight > 470) && s > 120) { s -= 6; n.style.fontSize = s + 'px'; }
+  let f = 72; t.style.fontSize = f + 'px';
+  while ((t.scrollWidth > 620 || t.offsetHeight > 250) && f > 36) { f -= 2; t.style.fontSize = f + 'px'; }
+};
+document.fonts.ready.then(() => setTimeout(fit, 300));
+</script>
+</body>
+</html>

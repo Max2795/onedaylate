@@ -17,6 +17,10 @@ The owner writes in Ukrainian: reply in Ukrainian.
 - `days.js`: list of days, newest first. The archive and prev/next links read it.
 - `shared/nav.js`: prev/next links on day pages.
 - `favicon.svg`: tab icon.
+- `shared/site.js`: switches for statistics (GoatCounter) and the email
+  sign-up (Buttondown); empty values keep them off.
+- `scripts/make-og.sh DATE`: renders the day's share card `days/DATE/og.png`
+  from `docs/og-day.html`. `scripts/build-feed.mjs`: the feed, built on deploy.
 - `docs/DAILY.md`: step-by-step for adding a day. Follow it.
 - `docs/DESIGN.md`: the approved design brief.
 - `docs/`, `.claude/`, `.impeccable/` are working files: never deploy them.

@@ -42,6 +42,9 @@ jobs:
             echo '</urlset>'
           } > _site/sitemap.xml
 
+      - name: Write the feed of new pages
+        run: node scripts/build-feed.mjs _site/feed.xml
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
