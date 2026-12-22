@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-21',
+    title: 'What’s the catch?',
+    theme: 'The Catch',
+    teaser: 'A tower catches a falling rocket, the House votes 331 to 0 on AI chips, and OpenAI’s agents stop work for a wedding.',
+    path: 'days/2026-12-21/',
+    colors: { paper: 'oklch(80% 0.066 320)', ink: 'oklch(18.5% 0.042 325)', accent: 'oklch(47% 0.19 354)' },
+    font: 'Shrikhand',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Shrikhand&display=swap'
+  },
+  {
     date: '2026-12-20',
     title: 'The day everyone reached for the brakes',
     theme: 'Guardrails',

@@ -1,0 +1,51 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.875rem; --text-sm: 1rem; --text-md: 1.125rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-section: clamp(2.375rem, 3.4vw + 1rem, 4rem); --text-title: clamp(1.625rem, 1.1vw + 1.1rem, 2.125rem); --text-lead: clamp(1.25rem, 0.6vw + 1rem, 1.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-swing: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1120px; --gutter: 40px; --gap-columns: 64px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300; --z-modal: 400; --z-tooltip: 600;
+
+  /* winter dusk over the marsh */
+  --sky-1: oklch(70% 0.082 312); --sky-2: oklch(80% 0.066 320); --sky-3: oklch(89% 0.046 345); --sky-4: oklch(94.5% 0.062 95);
+  --cloud-1: oklch(98% 0.012 345); --cloud-2: oklch(94% 0.026 338); --cloud-3: oklch(87% 0.046 325); --cloud-4: oklch(78% 0.062 318);
+  /* plum: ink, night and space */
+  --plum-1: oklch(60% 0.09 322); --plum-2: oklch(48% 0.095 324); --plum-3: oklch(38% 0.086 325); --plum-4: oklch(30% 0.07 325); --plum-5: oklch(23.5% 0.055 325); --plum-6: oklch(18.5% 0.042 325); --plum-7: oklch(14.5% 0.032 325);
+  /* marsh: reeds, moss, straw, water */
+  --moss-1: oklch(76% 0.105 112); --moss-2: oklch(62% 0.1 120); --moss-3: oklch(48% 0.082 126); --moss-4: oklch(37% 0.062 130); --moss-5: oklch(28% 0.045 134); --moss-6: oklch(21% 0.032 138);
+  --straw-1: oklch(92% 0.075 96); --straw-2: oklch(83% 0.095 88); --straw-3: oklch(70% 0.09 80); --straw-4: oklch(54% 0.07 72);
+  /* stainless steel under a pink sky */
+  --steel-1: oklch(98% 0.006 330); --steel-2: oklch(90% 0.014 325); --steel-3: oklch(76% 0.022 320); --steel-4: oklch(60% 0.03 318); --steel-5: oklch(44% 0.036 320); --steel-6: oklch(31% 0.036 322);
+  /* re-entry glow */
+  --plasma-1: oklch(94% 0.05 350); --plasma-2: oklch(80% 0.135 352); --plasma-3: oklch(66% 0.225 354); --plasma-4: oklch(50% 0.2 354); --plasma-5: oklch(36% 0.14 352);
+  --flame: oklch(97% 0.09 98); --lamp: oklch(91% 0.115 92);
+  --skin-1: oklch(82% 0.06 55); --skin-2: oklch(72% 0.075 50); --skin-3: oklch(58% 0.075 45); --skin-4: oklch(41% 0.06 42);
+
+  --shade-1: oklch(18.5% 0.042 325 / 0.24); --shade-2: oklch(18.5% 0.042 325 / 0.35); --shade-3: oklch(14.5% 0.032 325 / 0.6); --mask-faint: oklch(0% 0 0 / 0.22);
+
+  --color-light: oklch(97.5% 0.012 340);
+  --color-paper: oklch(80% 0.066 320); --color-paper-2: oklch(89% 0.046 345); --color-paper-3: oklch(94% 0.026 338);
+  --color-ink: oklch(18.5% 0.042 325); --color-ink-2: oklch(23.5% 0.055 325); --color-muted: oklch(32% 0.06 325);
+  --color-rule: oklch(18.5% 0.042 325 / 0.28);
+  --color-accent: oklch(47% 0.19 354); --color-accent-ink: oklch(98% 0.012 345); --color-focus: oklch(30% 0.07 325);
+  --color-error: oklch(50% 0.2 354); --color-success: oklch(48% 0.082 126);
+
+  --font-display: "Shrikhand", "Cooper Black", ui-serif, serif;
+  --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+  --radius-card: 8px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.01em;
+}
+/* high air and night: light text on plum */
+.night {
+  --color-ink: oklch(97.5% 0.012 340); --color-ink-2: oklch(93% 0.02 340); --color-muted: oklch(83% 0.035 330);
+  --color-paper: oklch(18.5% 0.042 325); --color-paper-2: oklch(23.5% 0.055 325); --color-paper-3: oklch(30% 0.07 325);
+  --color-rule: oklch(97.5% 0.012 340 / 0.26); --color-accent: oklch(80% 0.135 352); --color-accent-ink: oklch(18.5% 0.042 325); --color-focus: oklch(91% 0.115 92);
+}
+/* over the day side the sky is bright again: dark text on lilac */
+.world.night {
+  --color-ink: oklch(18.5% 0.042 325); --color-ink-2: oklch(23.5% 0.055 325); --color-muted: oklch(30% 0.06 325);
+  --color-paper: oklch(80% 0.066 320); --color-paper-2: oklch(89% 0.046 345); --color-rule: oklch(18.5% 0.042 325 / 0.28);
+  --color-accent: oklch(47% 0.19 354); --color-accent-ink: oklch(98% 0.012 345); --color-focus: oklch(30% 0.07 325);
+}
