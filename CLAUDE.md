@@ -15,7 +15,8 @@ The owner writes in Ukrainian: reply in Ukrainian.
 - `days/YYYY-MM-DD/`: one self-contained folder per day (`index.html`,
   `page.css`, `page.js`, `tokens.css`, `base.css`).
 - `days.js`: list of days, newest first. The archive and prev/next links read it.
-- `about/`: how the site is made, its rules, privacy. Keep the privacy notes
+- `about/`: how the site is made, its rules, RSS (`#rss`, never link readers
+  to the raw `feed.xml`), privacy. Keep the privacy notes
   true when a service is added or removed. No links to GitHub anywhere on the
   public site (owner's rule, 22 Dec 2026).
 - `shared/nav.js`: prev/next links and the "Share this page" button on day

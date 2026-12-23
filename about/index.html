@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About and privacy | One Day Late</title>
-<meta name="claude:search" content="The About page of One Day Late, a daily news digest. It says how the site is made with AI and approved by a person, which rules the writing follows, and what the site does with visitor data. Night blue, with the same rising sun as the start page.">
+<meta name="claude:search" content="The About page of One Day Late, a daily news digest. It says how the site is made with AI and approved by a person, which rules the writing follows, how to follow it by RSS, and what the site does with visitor data. Night blue, with the same rising sun as the start page.">
 <meta name="description" content="How One Day Late is made, the rules it follows, and what happens to your data.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="One Day Late">
@@ -55,11 +55,16 @@ p, ul { margin: 0; text-wrap: pretty; }
 .part h2 { font-size: var(--text-h2); line-height: 1.15; letter-spacing: -0.02em; }
 .part__text { max-width: 62ch; display: grid; gap: var(--space-md); color: var(--color-ink-2); }
 .part ul { padding-left: 1.1em; display: grid; gap: var(--space-sm); } .part li::marker { color: var(--color-accent); }
+.feed { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
+.feed code { padding: var(--space-sm) var(--space-md); border: 2px solid var(--color-rule); border-radius: var(--radius); background: var(--color-paper-3); color: var(--color-ink); font: inherit; overflow-wrap: anywhere; user-select: all; }
+.btn { min-height: 52px; padding: 0 var(--space-lg); border: 2px solid var(--color-accent); border-radius: var(--radius); background: var(--color-accent); color: var(--color-accent-ink); font: inherit; font-weight: 800; cursor: pointer; transition: background-color 200ms var(--ease-out); }
+.btn[hidden] { display: none; } .btn:hover { background: var(--color-ink); border-color: var(--color-ink); } .btn:active { transform: scale(0.98); }
+section { scroll-margin-top: var(--space-lg); }
 .foot { padding-block: var(--space-lg) var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-lg); }
 .foot a { display: inline-block; padding-block: var(--space-sm); }
 @media (max-width: 60rem) { :root { --gutter: 24px; } .part { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-xl); } }
 @media (max-width: 40rem) { :root { --gutter: 16px; } .hero p { margin-bottom: 200px; } .sun { width: 64vw; right: 18%; } }
-@media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .sun { animation: none; } .btn { transition: none; } }
 </style>
 </head>
 <body>
@@ -94,6 +99,15 @@ p, ul { margin: 0; text-wrap: pretty; }
     </div>
   </section>
 
+  <section class="part" id="rss">
+    <h2>Follow by RSS</h2>
+    <div class="part__text">
+      <p>RSS is a way to follow a site without giving it your email address. You add the site to a reader app, such as Feedly or Inoreader, and every new page shows up there by itself.</p>
+      <p>To follow One Day Late, paste this address into your reader:</p>
+      <p class="feed"><code id="feed-url">https://onedaylate.com/feed.xml</code><button class="btn" id="feed-copy" type="button" aria-live="polite" hidden>Copy address</button></p>
+    </div>
+  </section>
+
   <section class="part" id="privacy">
     <h2>Your privacy</h2>
     <div class="part__text">
@@ -107,8 +121,20 @@ p, ul { margin: 0; text-wrap: pretty; }
 
 <footer class="container foot">
   <a href="../index.html">All days</a>
-  <a href="https://onedaylate.com/feed.xml">RSS feed</a>
 </footer>
 <script src="../shared/site.js"></script>
+<script>
+(() => {
+  const btn = document.getElementById('feed-copy'), code = document.getElementById('feed-url');
+  if (!navigator.clipboard) return;
+  btn.hidden = false;
+  let back = 0;
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(code.textContent); btn.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren(code); btn.textContent = 'Press copy'; }
+    clearTimeout(back); back = setTimeout(() => { btn.textContent = 'Copy address'; }, 2600);
+  });
+})();
+</script>
 </body>
 </html>
