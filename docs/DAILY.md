@@ -5,8 +5,11 @@ One page per day, about the day before. Each page is self-contained in
 
 ## Steps
 
-1. **Research yesterday.** Search each desk below for the date. Keep only
-   what happened or was reported that day. Note where sources disagree.
+1. **Research yesterday.** Look through each desk below for the date. Keep only
+   what happened or was reported that day, then choose the main news: a desk
+   with nothing important is left out, except Trending, which is always on
+   the page (see "The main news comes first" in
+   `CLAUDE.md`). Note where sources disagree.
 2. **Pick the concept.** Find the story or mood that defined the day and
    choose a concept for the whole page that fits it: its shape, its look and
    how much it moves (19 Dec 2026: a record film opening, so a movie palace).
@@ -15,10 +18,10 @@ One page per day, about the day before. Each page is self-contained in
    world, page shape, palette and typeface do not repeat, and so the new page
    is at least as rich and finished as they are.
 3. **Write the page** in `days/YYYY-MM-DD/` (own `index.html`, CSS, JS).
-   Required content: World, Politics, Markets, Tech and AI,
-   culture/sport/science as the day warrants, Trending, the key numbers,
-   **conclusion last**, then sources. The sections, their order (apart from
-   the conclusion and sources) and their form are free. Copy the footer `day-nav` block and the
+   Required content: the main news of the day, **Trending**, the key numbers,
+   **conclusion last**, then sources. The other desks are optional.
+   The sections, their order (apart from the conclusion
+   and sources) and their form are free. Copy the footer `day-nav` block and the
    shared scripts from an earlier day. Copy the head tags too (icon,
    share tags, `og:url` and `canonical` set to
    `https://onedaylate.com/days/YYYY-MM-DD/`, `og:image` set to
@@ -45,6 +48,8 @@ One page per day, about the day before. Each page is self-contained in
 - Markets are closed at weekends: use Friday's close and say so.
 
 ## The desks
+
+Where to look. Only Trending must be on every page.
 
 | Desk | Read |
 |---|---|

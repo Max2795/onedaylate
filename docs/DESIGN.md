@@ -4,10 +4,11 @@ Approved 2026-12-20.
 
 ## Intent
 
-A daily site. Each day one new page is added that sums up the previous day:
-world news, politics, technology, AI, financial markets, other major events,
-and whatever was trending on Reddit, X and similar places. Written in English,
-in plain language anyone can follow, with humor where it fits.
+A daily site. Each day one new page is added with the main news of the
+previous day, chosen from world news, politics, markets, technology and AI,
+science, culture, sport, and what was trending on Reddit, X and similar
+places. Written in English, in plain language anyone can follow, with humor
+where it fits.
 
 What makes it special: **every page has its own design**, chosen to match the
 theme of that day's news. Each page is a concrete, richly drawn world with its
@@ -18,6 +19,7 @@ conclusion.
 
 - One page per day, self-contained, visually unlike the other days.
 - Simple, short, accessible writing. Jokes only where appropriate.
+- The main news of the day on every page; topics are chosen, not all required.
 - A "what was trending" section on every page.
 - A conclusion at the end of every page.
 - Sources linked at the bottom of every page.
@@ -57,14 +59,15 @@ docs/DAILY.md           how to add a day; the source list
 
 ## Required content of every day page
 
-Updated 21 Dec 2026: this is content to cover, not a fixed section order.
+Updated 22 Dec 2026: this is content to cover, not a fixed section order.
 The page's shape is chosen per day (see "Every page is built differently" in
 `CLAUDE.md`).
 
 - An opening that sets the day's theme, and the top stories at a glance.
-- World, Politics, Markets, Tech and AI, Culture/Sport/Science as the day
-  warrants.
-- Trending: what people were talking about online.
+- The main news of the day. World, Politics, Markets, Tech and AI, Science,
+  Culture and Sport are topics to choose from; a page does not have to cover
+  them all.
+- **Trending** (always): what people were talking about online.
 - The day's key numbers.
 - **Conclusion** (always last before sources).
 - Sources.

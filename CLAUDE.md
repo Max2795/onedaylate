@@ -1,10 +1,10 @@
 # One Day Late
 
-A static news site. Every morning one new page sums up the day before:
-world, politics, markets, tech and AI, science, culture and sport, and what
-was trending online (Reddit, X, Hacker News). Each page tells the day as one
-story, in a design built around that day's biggest story, and ends with a
-conclusion. All site content is in English.
+A static news site. Every morning one new page gives the main news of the day
+before, chosen from world, politics, markets, tech and AI, science, culture,
+sport, and what was trending online (Reddit, X, Hacker News). Each page tells
+the day as one story, in a design built around that day's biggest story, and
+ends with a conclusion. All site content is in English.
 
 The owner writes in Ukrainian: reply in Ukrainian.
 
@@ -33,15 +33,32 @@ open `http://localhost:4173`.
 
 ## Every new day
 
-1. Research the day before across all desks; note where sources disagree.
+1. Look over the day before in all topics, then pick the main news (see "The
+   main news comes first" below); note where sources disagree.
 2. Find the world the day is set in (see "Every page is a world" below) and
    a page shape that follows from it. Neither may repeat a recent page, and
    nor may the palette or typeface (check `days.js` and the last three pages).
-3. Required content: every desk, Trending, the key numbers, **the conclusion
-   last**, then sources with links. The shape that holds them is free.
+3. Required content: the main news of the day, **Trending**, the key numbers,
+   **the conclusion last**, then sources with links. The other topics are
+   optional. The shape that holds them is free.
 4. Add the entry at the top of `days.js`, and update the plain fallback markup
    in `index.html` (`latest-btn`, `leaf-day`, first `wall` item).
 5. Check at desktop and phone width (no sideways scroll, no console errors).
+
+## The main news comes first
+
+The point of the site is the main news of the day (owner's rule, 22 Dec 2026).
+
+- **Trending is on every page, always.** It is the one required topic.
+- World, Politics, Markets, Tech and AI, Science, Culture and Sport are topics
+  to choose from, not a checklist. A page does not have to cover all of them.
+- Look at every topic when researching, then keep what mattered that day. If
+  one of these had nothing important, leave it out: no filler, and no note saying
+  it is missing.
+- One topic can have several stories and another none. The biggest stories get
+  the most room.
+- Judge a story by how much it mattered, not by whether it suits the page's
+  theme or mood.
 
 ## Every page is a world
 
@@ -71,7 +88,7 @@ next, conclusion. Do not repeat it.
 
 - Let the world decide how the reader moves through the day: rooms, stops, a
   ledger, a map, hours on a clock, a programme, a letter, and so on.
-- The brief, the desks, Trending and the numbers can be woven together in any
+- The brief, the stories, Trending and the numbers can be woven together in any
   order, as long as the content is there and the conclusion comes last.
 - Never repeat the shape, world, palette or typeface of the last few days.
 
