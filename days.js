@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-22',
+    title: 'The long way home',
+    theme: 'Homeward',
+    teaser: 'A whole rocket comes back, the Red Cross finds out its house has a buyer, and a film legend dies on his ranch.',
+    path: 'days/2026-12-22/',
+    colors: { paper: 'oklch(82% 0.05 168)', ink: 'oklch(20% 0.03 50)', accent: 'oklch(43% 0.122 35)' },
+    font: 'Smokum',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Smokum&display=swap'
+  },
+  {
     date: '2026-12-21',
     title: 'What’s the catch?',
     theme: 'The Catch',
