@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About and privacy | One Day Late</title>
+<meta name="claude:search" content="The About page of One Day Late, a daily news digest. It says how the site is made with AI and approved by a person, which rules the writing follows, and what the site does with visitor data. Night blue, with the same rising sun as the start page.">
+<meta name="description" content="How One Day Late is made, the rules it follows, and what happens to your data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One Day Late">
+<meta property="og:title" content="About One Day Late">
+<meta property="og:description" content="How the site is made and the rules it follows.">
+<meta property="og:url" content="https://onedaylate.com/about/">
+<meta property="og:image" content="https://onedaylate.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One Day Late: yesterday’s news in one page.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://onedaylate.com/about/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Unbounded:wght@800&display=swap">
+<style>
+/* Hallmark · shape: one column of answers beside their questions, under the start page's sun · genre: editorial · theme: custom, shares the start page · job: read · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 · weakest: P, a plain page on purpose: it answers questions and gets out of the way */
+:root {
+  --color-paper: oklch(19% 0.038 240); --color-paper-3: oklch(14.5% 0.03 240);
+  --color-ink: oklch(96.5% 0.012 95); --color-ink-2: oklch(86% 0.022 235); --color-muted: oklch(72% 0.035 235);
+  --color-rule: oklch(96.5% 0.012 95 / 0.2); --color-accent: oklch(80% 0.15 58); --color-accent-ink: oklch(19% 0.038 240); --color-focus: oklch(88% 0.14 80);
+  --color-sun: oklch(80% 0.15 58); --color-sun-hot: oklch(90% 0.12 85);
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif; --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lead: clamp(1.25rem, 0.6vw + 1rem, 1.5rem); --text-h2: clamp(1.25rem, 1vw + 0.9rem, 1.625rem); --text-hero: clamp(2.25rem, 5vw, 4.5rem);
+  --container: 1240px; --gutter: 56px; --radius: 8px; --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper-3); }
+::selection { background: var(--color-accent); color: var(--color-accent-ink); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+a { color: inherit; text-underline-offset: 0.16em; } a:hover { color: var(--color-accent); }
+h1, h2 { margin: 0; font-family: var(--font-display); font-weight: 800; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p, ul { margin: 0; text-wrap: pretty; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.hero { position: relative; isolation: isolate; overflow: clip; border-bottom: 4px solid var(--color-ink); background: linear-gradient(to bottom, var(--color-paper-3), var(--color-paper) 50%, color-mix(in oklab, var(--color-sun) 26%, var(--color-paper))); }
+.sun { position: absolute; z-index: -1; right: 8%; bottom: 0; width: min(40vw, 440px); aspect-ratio: 1; border-radius: 50%; transform: translateY(46%); background: radial-gradient(circle at 50% 30%, var(--color-sun-hot), var(--color-sun) 58%); box-shadow: 0 0 120px 24px color-mix(in oklab, var(--color-sun) 40%, transparent); animation: rise 2200ms var(--ease-out) both; }
+@keyframes rise { from { transform: translateY(100%); } to { transform: translateY(46%); } }
+.wordmark { display: inline-block; padding-block: var(--space-lg); font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; text-decoration: none; }
+.hero h1 { margin-top: var(--space-xl); font-size: var(--text-hero); line-height: 1.04; letter-spacing: -0.035em; max-width: 14ch; } .name { display: block; white-space: nowrap; }
+.hero p { margin: var(--space-lg) 0 var(--space-3xl); max-width: 34ch; font-size: var(--text-lead); line-height: 1.45; }
+.part { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-md) var(--space-2xl); padding-block: var(--space-2xl); border-bottom: 1px solid var(--color-rule); }
+.part h2 { font-size: var(--text-h2); line-height: 1.15; letter-spacing: -0.02em; }
+.part__text { max-width: 62ch; display: grid; gap: var(--space-md); color: var(--color-ink-2); }
+.part ul { padding-left: 1.1em; display: grid; gap: var(--space-sm); } .part li::marker { color: var(--color-accent); }
+.foot { padding-block: var(--space-lg) var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-lg); }
+.foot a { display: inline-block; padding-block: var(--space-sm); }
+@media (max-width: 60rem) { :root { --gutter: 24px; } .part { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-xl); } }
+@media (max-width: 40rem) { :root { --gutter: 16px; } .hero p { margin-bottom: 200px; } .sun { width: 64vw; right: 18%; } }
+@media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="container">
+    <a class="wordmark" href="../index.html">One Day Late</a>
+    <h1>About <span class="name">One Day Late</span></h1>
+    <p>One page a day about the day before: the main news, in plain words, in a design made only for that day.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="part">
+    <h2>How it is made</h2>
+    <div class="part__text">
+      <p>One Day Late began as a person’s idea and is brought to life with the help of AI.</p>
+      <p>The site and its design are generated with AI. A person reviews and approves every page before it goes online.</p>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2>The rules we follow</h2>
+    <div class="part__text">
+      <ul>
+        <li>Every story links to the reports it is based on.</li>
+        <li>If those reports disagree, the page says so.</li>
+        <li>No invented numbers, quotes or claims about what people said online.</li>
+        <li>Jokes stay away from deaths, disasters, disease and war.</li>
+        <li>The page is a summary. For the full story, follow the links.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part" id="privacy">
+    <h2>Your privacy</h2>
+    <div class="part__text">
+      <p>The site has no ads, no accounts and no tracking cookies.</p>
+      <p>The site’s typefaces come from Google Fonts. Google and the company that hosts the site receive your IP address when a page opens, as happens on most websites.</p>
+      <p data-if="goatcounter" hidden>Visits are counted with GoatCounter, which uses no cookies. We see which pages are read and which sites people come from, not who they are.</p>
+      <p data-if="buttondown" hidden>If you sign up by email, Buttondown keeps your address and sends the messages. We use it only to tell you about new pages. Every email has a link to unsubscribe.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="container foot">
+  <a href="../index.html">All days</a>
+  <a href="https://onedaylate.com/feed.xml">RSS feed</a>
+</footer>
+<script src="../shared/site.js"></script>
+</body>
+</html>

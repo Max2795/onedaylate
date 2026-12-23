@@ -15,13 +15,18 @@ The owner writes in Ukrainian: reply in Ukrainian.
 - `days/YYYY-MM-DD/`: one self-contained folder per day (`index.html`,
   `page.css`, `page.js`, `tokens.css`, `base.css`).
 - `days.js`: list of days, newest first. The archive and prev/next links read it.
-- `shared/nav.js`: prev/next links on day pages.
-- `favicon.svg`: tab icon.
+- `about/`: how the site is made, its rules, privacy. Keep the privacy notes
+  true when a service is added or removed. No links to GitHub anywhere on the
+  public site (owner's rule, 22 Dec 2026).
+- `shared/nav.js`: prev/next links and the "Share this page" button on day
+  pages. The button goes into `<div class="day-follow" data-follow></div>`.
+- `favicon.svg`: tab icon. `apple-touch-icon.png`: the same for iPhones.
 - `shared/site.js`: switches for statistics (GoatCounter) and the email
   sign-up (Buttondown); empty values keep them off.
-- `scripts/make-og.sh DATE`: renders the day's share card `days/DATE/og.png`
-  from `docs/og-day.html`, and the Instagram card `ig.jpg` from
-  `docs/ig-day.html`. `scripts/build-feed.mjs`: the feed, built on deploy.
+- `scripts/make-og.sh DATE`: photographs the first screen of the day's page,
+  without its buttons, as the share card `days/DATE/og.png` and the poster
+  `ig.jpg` (Instagram and the start page). `scripts/build-feed.mjs`: the feed,
+  built on deploy.
 - `scripts/post-social.mjs`: posts each new day to X and Instagram after
   deploy (`.github/workflows/social.yml`); off until its secrets are set.
 - `docs/DAILY.md`: step-by-step for adding a day. Follow it.
@@ -42,7 +47,7 @@ open `http://localhost:4173`.
    **the conclusion last**, then sources with links. The other topics are
    optional. The shape that holds them is free.
 4. Add the entry at the top of `days.js`, and update the plain fallback markup
-   in `index.html` (`latest-btn`, `leaf-day`, first `wall` item).
+   in `index.html` (`latest-btn`, `leaf-day`, first `wall` item with its poster `ig.jpg`).
 5. Check at desktop and phone width (no sideways scroll, no console errors).
 
 ## The main news comes first

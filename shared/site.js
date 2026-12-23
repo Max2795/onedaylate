@@ -19,6 +19,9 @@ window.SITE = {
     document.head.append(s);
   }
 
+  // About page: privacy notes that are only true while a feature is on.
+  document.querySelectorAll('[data-if]').forEach((el) => { el.hidden = !S[el.dataset.if]; });
+
   if (!S.buttondown) return;
   const action = 'https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(S.buttondown);
 
@@ -30,13 +33,13 @@ window.SITE = {
     if (form) form.action = action;
   }
 
-  // Day pages: a link to the sign-up block next to the earlier/later links.
-  const nav = document.getElementById('day-nav');
-  if (nav) {
+  // Day pages: a link to the sign-up block, after the conclusion or next to the earlier/later links.
+  const place = document.querySelector('[data-follow]') || document.getElementById('day-nav');
+  if (place) {
     const a = document.createElement('a');
     a.className = 'btn btn--ghost';
     a.href = '../../index.html#subscribe';
     a.textContent = 'New pages by email';
-    nav.append(a);
+    place.append(a);
   }
 })();

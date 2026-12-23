@@ -26,7 +26,7 @@ jobs:
       - name: Collect the public files only
         run: |
           mkdir _site
-          cp -r index.html 404.html days.js favicon.svg og.png robots.txt CNAME days shared _site/
+          cp -r index.html 404.html days.js favicon.svg apple-touch-icon.png og.png robots.txt CNAME about days shared _site/
           find _site -name ".impeccable" -type d -prune -exec rm -rf {} +
           touch _site/.nojekyll
 
@@ -36,6 +36,7 @@ jobs:
             echo '<?xml version="1.0" encoding="UTF-8"?>'
             echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             echo "  <url><loc>https://onedaylate.com/</loc></url>"
+            echo "  <url><loc>https://onedaylate.com/about/</loc></url>"
             for d in $(ls days | sort -r); do
               echo "  <url><loc>https://onedaylate.com/days/$d/</loc><lastmod>$d</lastmod></url>"
             done

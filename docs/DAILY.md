@@ -22,10 +22,13 @@ One page per day, about the day before. Each page is self-contained in
    **conclusion last**, then sources. The other desks are optional.
    The sections, their order (apart from the conclusion
    and sources) and their form are free. Copy the footer `day-nav` block and the
-   shared scripts from an earlier day. Copy the head tags too (icon,
+   shared scripts from an earlier day. Put
+   `<div class="day-follow" data-follow></div>` at the end of the conclusion:
+   the share button and the email link appear there. Copy the head tags too (icon,
    share tags, `og:url` and `canonical` set to
    `https://onedaylate.com/days/YYYY-MM-DD/`, `og:image` set to
-   `https://onedaylate.com/days/YYYY-MM-DD/og.png`) and the three scripts
+   `https://onedaylate.com/days/YYYY-MM-DD/og.png`, `og:image:alt` with one
+   sentence on what the scene shows, `apple-touch-icon`) and the three scripts
    (`days.js`, `shared/nav.js`, `shared/site.js`).
 4. **Register it.** Add an entry at the top of `days.js` (date, title, theme,
    teaser, path, three colours, display font). The archive and the
@@ -33,9 +36,14 @@ One page per day, about the day before. Each page is self-contained in
    the root `index.html` (the `latest-btn` link, the `leaf-day` block and the
    first item of the `wall` list) to the new day: that is what shows when
    scripts are off.
-5. **Make its share cards.** After registering the day, run
-   `bash scripts/make-og.sh YYYY-MM-DD` and look at `days/YYYY-MM-DD/og.png`
-   (links and X) and `days/YYYY-MM-DD/ig.jpg` (Instagram, 1080 x 1350).
+5. **Make its share cards.** Run `bash scripts/make-og.sh YYYY-MM-DD` and look
+   at `days/YYYY-MM-DD/og.png` (links and X) and `days/YYYY-MM-DD/ig.jpg`
+   (Instagram and the start page's poster wall, 1080 x 1350). They are pictures
+   of the page's own first screen, without buttons, taken with reduced motion.
+   So the title, the date and the scene must all fit at 1280 x 672 and at
+   600 x 750. If something is cut off, fix the page's CSS at that size; to
+   leave an element out, give it `data-card-hide`. Run it again after any
+   change to the first screen.
 6. **Check it.** Open the page at desktop and phone width, with reduced
    motion on, and confirm every source link is right.
 
