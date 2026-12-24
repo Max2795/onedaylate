@@ -1,0 +1,48 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.9375rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lg: 1.375rem; --text-xl: 1.625rem;
+  --text-section: clamp(2.125rem, 3vw + 1rem, 3.875rem); --text-sub: clamp(1.375rem, 0.8vw + 1rem, 1.75rem); --text-lead: clamp(1.25rem, 0.6vw + 1rem, 1.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 520ms;
+  --container: 1200px; --gutter: 40px; --gap-columns: 64px;
+  --z-base: 1; --z-raised: 10; --z-tooltip: 600;
+
+  /* snow under floodlights, down to the night above the storm */
+  --i1: oklch(98% 0.01 225); --i2: oklch(93.5% 0.026 225); --i3: oklch(87% 0.045 227); --i4: oklch(76% 0.068 231); --i5: oklch(62% 0.088 238); --i6: oklch(48% 0.092 246); --i7: oklch(36.5% 0.082 252); --i8: oklch(27% 0.062 256); --i9: oklch(20.5% 0.046 259); --i10: oklch(15% 0.032 262);
+  /* plaster, terrazzo and lamplight inside */
+  --c1: oklch(98% 0.014 78); --c2: oklch(94.5% 0.028 72); --c3: oklch(89% 0.045 68); --c4: oklch(81% 0.06 64); --c5: oklch(69% 0.066 58); --c6: oklch(55% 0.06 52); --c7: oklch(41% 0.05 48); --c8: oklch(29% 0.038 45); --c9: oklch(20% 0.028 45);
+  /* tangerine: the tape, the seats, the de-icing fluid, Mars */
+  --o1: oklch(92% 0.062 72); --o2: oklch(84% 0.115 64); --o3: oklch(76% 0.162 55); --o4: oklch(68.5% 0.187 46); --o5: oklch(59% 0.178 41); --o6: oklch(47% 0.142 38); --o7: oklch(35% 0.102 36); --o8: oklch(25% 0.066 35);
+  /* chrome and aluminium */
+  --s1: oklch(98.5% 0.004 230); --s2: oklch(92% 0.01 232); --s3: oklch(82% 0.016 234); --s4: oklch(68% 0.022 236); --s5: oklch(52% 0.027 240); --s6: oklch(38% 0.03 245); --s7: oklch(26% 0.028 250);
+  /* spearmint: signs that say go, crews on the apron, spruce */
+  --g1: oklch(93% 0.05 165); --g2: oklch(84% 0.095 163); --g3: oklch(71% 0.118 160); --g4: oklch(55% 0.1 160); --g5: oklch(40% 0.073 162); --g6: oklch(28% 0.048 165);
+  /* a little rose for scarves, cases and dawn */
+  --q1: oklch(90% 0.05 12); --q2: oklch(79% 0.105 14); --q3: oklch(66% 0.15 16); --q4: oklch(51% 0.135 18); --q5: oklch(37% 0.095 18);
+  /* lamps */
+  --l1: oklch(98% 0.045 92); --l2: oklch(92.5% 0.095 86); --l3: oklch(85% 0.135 78);
+  /* skin and hair */
+  --k1: oklch(88% 0.045 62); --k2: oklch(78% 0.07 56); --k3: oklch(64% 0.078 50); --k4: oklch(49% 0.068 46); --k5: oklch(37% 0.05 44);
+  --shade-1: oklch(15% 0.032 262 / 0.18); --shade-2: oklch(15% 0.032 262 / 0.38);
+
+  --color-paper: oklch(93.5% 0.026 225); --color-paper-2: oklch(94.5% 0.028 72); --color-paper-3: oklch(87% 0.045 227);
+  --color-ink: oklch(20.5% 0.046 259); --color-ink-2: oklch(27% 0.062 256); --color-muted: oklch(36.5% 0.06 254);
+  --color-rule: oklch(20.5% 0.046 259 / 0.26);
+  --color-accent: oklch(68.5% 0.187 46); --color-accent-ink: oklch(15% 0.032 262); --color-focus: oklch(36.5% 0.082 252);
+  --color-link: oklch(47% 0.142 38); --color-light: oklch(98% 0.014 78);
+  --color-error: oklch(47% 0.142 38); --color-success: oklch(40% 0.073 162);
+
+  --font-display: "Dela Gothic One", "Arial Black", "Haettenschweiler", ui-sans-serif, sans-serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+  --radius-card: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: 0;
+}
+/* night outside, or a dark board: light text */
+.night {
+  --color-ink: oklch(97% 0.012 80); --color-ink-2: oklch(92% 0.02 80); --color-muted: oklch(84% 0.03 228);
+  --color-paper: oklch(20.5% 0.046 259); --color-paper-2: oklch(27% 0.062 256); --color-paper-3: oklch(36.5% 0.082 252);
+  --color-rule: oklch(97% 0.012 80 / 0.26); --color-focus: oklch(85% 0.135 78); --color-link: oklch(84% 0.115 64);
+}
+/* paper lying on something dark: dark ink again */
+.paper { --color-ink: oklch(20.5% 0.046 259); --color-muted: oklch(36.5% 0.06 254); --color-rule: oklch(20.5% 0.046 259 / 0.26); --color-focus: oklch(36.5% 0.082 252); --color-link: oklch(47% 0.142 38); }
