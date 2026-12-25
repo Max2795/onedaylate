@@ -13,9 +13,11 @@ One page per day, about the day before. Each page is self-contained in
 2. **Pick the concept.** Find the story or mood that defined the day and
    choose a concept for the whole page that fits it: its shape, its look and
    how much it moves (19 Dec 2026: a record film opening, so a movie palace).
-   Read "Every page is a world", "Every page is built differently" and "Easy
-   to read" in `CLAUDE.md`. Check `days.js` and the last three pages so the
-   world, page shape, palette and typeface do not repeat, and so the new page
+   Read "Every page is a world", "Every page has a wow moment", "Every page is
+   built differently" and "Easy to read" in `CLAUDE.md`. Name the wow moment
+   and the technique behind it (3D, shaders, film craft and so on). Check
+   `days.js` and the last three pages so the world, page shape, technique,
+   palette and typeface do not repeat, and so the new page
    is at least as rich and finished as they are.
 3. **Write the page** in `days/YYYY-MM-DD/` (own `index.html`, CSS, JS).
    Required content: the main news of the day, **Trending**, the key numbers,

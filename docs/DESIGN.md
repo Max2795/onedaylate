@@ -26,7 +26,8 @@ conclusion.
 
 ## Non-goals
 
-- No CMS, no backend, no build step, no framework.
+- No CMS, no backend, no build step, no site framework. A page may carry its
+  own libraries (three.js and the like), bundled once into its folder.
 - No shared visual template between days.
 
 ## Anti-goals

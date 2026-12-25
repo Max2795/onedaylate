@@ -85,6 +85,32 @@ two flat, text-only test pages were rejected as a drop in quality).
   where it fits. The amount varies by day; a fully still page is a rare
   choice, made only when the story asks for stillness.
 
+## Every page has a wow moment
+
+Owner's rule, 25 Dec 2026: use every design technology there is, make each
+site different and extraordinarily good, and let it deliver the news.
+
+- Nothing is off the table: real 3D (three.js, WebGL, shaders), canvas and
+  particles, SVG and CSS 3D, physics, scroll-driven scenes, sound the reader
+  switches on, moving type, and film craft (camera moves, depth of field,
+  changing light, cuts, slow reveals, title sequences).
+- Every page has at least one moment a visitor would record and send to a
+  friend. Name it before building, and check at the end that it really lands.
+- The technique comes from the story, so it changes too. Do not use the same
+  main technique as the last two pages; 3D every night would become a template.
+- The wow moment tells the news: the reader understands something better after
+  seeing it. "Easy to read" below still holds, and stories about deaths,
+  disasters, disease or war stay calm.
+- Libraries live with the page, never on a CDN: bundle only what is used into
+  `days/DATE/vendor/` with its licence note (three.js comes to about 140 KB
+  compressed) and commit the source beside it.
+- Text shows first and the heavy scene loads after it. Draw at a pixel ratio
+  of 2 at most, pause scenes that are off screen, and keep the phone smooth.
+- Without WebGL or scripts there is a drawn still picture. With reduced motion
+  the scene shows one finished frame; the share cards are taken that way.
+- Models, textures and sounds are made in code or free to use; no real logos,
+  photos or likenesses.
+
 ## Every page is built differently
 
 Pages must also differ in structure, not only in colour and animation (owner's
