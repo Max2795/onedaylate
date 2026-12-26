@@ -1,0 +1,34 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.9375rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lg: 1.375rem; --text-xl: 1.625rem;
+  --text-hero: clamp(3rem, 8.6vw, 8.5rem); --text-section: clamp(1.75rem, 2.7vw + 0.6rem, 3.375rem); --text-sub: clamp(1.1875rem, 0.7vw + 0.9rem, 1.5rem); --text-lead: clamp(1.25rem, 0.5vw + 1.05rem, 1.5rem); --text-big: clamp(1.5rem, 2.1vw + 0.7rem, 2.625rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 520ms;
+  --container: 1200px; --gutter: 40px; --gap-columns: 64px; --section-gap: 112px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300; --z-tooltip: 600;
+
+  /* night on the mountain: warm graphite, never blue */
+  --g0: oklch(11.5% 0.006 50); --g1: oklch(15% 0.008 50); --g2: oklch(19.5% 0.010 48); --g3: oklch(27% 0.012 48); --g4: oklch(40% 0.012 50); --g5: oklch(62% 0.012 60);
+  /* cladding: silver */
+  --s1: oklch(96% 0.004 240); --s2: oklch(91.5% 0.007 235); --s3: oklch(85% 0.009 235); --s4: oklch(74% 0.011 238); --s5: oklch(56% 0.012 240); --s6: oklch(38% 0.012 240);
+  /* the red lamps astronomers work by */
+  --r1: oklch(66% 0.215 28); --r2: oklch(53% 0.208 27); --r3: oklch(45% 0.178 26); --r4: oklch(24% 0.078 24); --r5: oklch(18% 0.052 24);
+  /* starlight, dusk copper, desert morning */
+  --star: oklch(96.5% 0.012 85); --star2: oklch(88% 0.018 80); --copper: oklch(80% 0.075 64); --copper2: oklch(70% 0.125 54); --sand1: oklch(90.5% 0.036 74); --sand2: oklch(84% 0.05 68); --earth: oklch(25% 0.036 48);
+  /* Finland, orbit */
+  --slate: oklch(33% 0.018 258); --slate2: oklch(23% 0.015 262); --orbit: oklch(17.5% 0.032 255);
+  --ink: oklch(18% 0.012 45); --ink2: oklch(30% 0.018 45);
+  --shade: oklch(11.5% 0.006 50 / 0.62); --shade-0: oklch(11.5% 0.006 50 / 0); --hair: oklch(96.5% 0.012 85 / 0.24); --hair-d: oklch(18% 0.012 45 / 0.26);
+
+  --color-paper: var(--g1); --color-paper-2: var(--g2); --color-paper-3: var(--g3);
+  --color-ink: var(--star); --color-ink-2: var(--star2); --color-muted: var(--star2);
+  --color-rule: var(--hair); --color-accent: var(--r2); --color-accent-ink: var(--star); --color-focus: var(--copper);
+  --color-error: var(--r2); --color-success: var(--s4);
+
+  --font-display: "Krona One", "Eurostile Extended", "Arial Black", ui-sans-serif, sans-serif;
+  --font-body: "Onest", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+  --radius-card: 3px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --tracking-display: -0.02em;
+}
+/* daylight grounds: dark ink */
+.day { --color-ink: var(--ink); --color-ink-2: var(--ink2); --color-muted: var(--ink2); --color-rule: var(--hair-d); --color-focus: var(--r3); }
