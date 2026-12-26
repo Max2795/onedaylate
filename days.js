@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-25',
+    title: 'Look up',
+    theme: 'The Big Dome',
+    teaser: 'The Christmas truce in Ukraine ends and missiles hit Kyiv about an hour later, a pope and a king both point at a star, and the biggest telescope dome on Earth makes half a turn.',
+    path: 'days/2026-12-25/',
+    colors: { paper: 'oklch(15% 0.008 50)', ink: 'oklch(96.5% 0.012 85)', accent: 'oklch(66% 0.215 28)' },
+    font: 'Krona One',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Krona+One&display=swap'
+  },
+  {
     date: '2026-12-24',
     title: 'All is calm, almost',
     theme: 'The New Tree',
