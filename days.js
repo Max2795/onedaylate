@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-26',
+    title: 'Breath on the glass',
+    theme: 'Windows',
+    teaser: 'About 3,000 blocks of flats in Kyiv are without heat after the truce ends, a warship off Cuba is filmed from a cruise ship, and 83,000 cricket fans watch it rain.',
+    path: 'days/2026-12-26/',
+    colors: { paper: 'oklch(33% 0.082 10)', ink: 'oklch(95.5% 0.022 70)', accent: 'oklch(83% 0.125 72)' },
+    font: 'Literata',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..800&display=swap'
+  },
+  {
     date: '2026-12-25',
     title: 'Look up',
     theme: 'The Big Dome',

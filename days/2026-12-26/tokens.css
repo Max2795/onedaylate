@@ -1,0 +1,39 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.9375rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lg: 1.375rem;
+  --text-hero: clamp(3.25rem, 7.1vw, 8.5rem); --text-section: clamp(2rem, 2.5vw + 0.75rem, 3.5rem); --text-sub: clamp(1.25rem, 0.5vw + 1.05rem, 1.5rem); --text-lead: clamp(1.25rem, 0.4vw + 1.1rem, 1.4375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 520ms;
+  --container: 1240px; --gutter: 56px; --gap-columns: 56px; --section-gap: 112px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300; --z-tooltip: 600;
+
+  /* the kitchen: raspberry paint, candle, enamel white */
+  --wall: oklch(33% 0.082 10); --wall-deep: oklch(23.5% 0.058 8); --wall-am: oklch(36% 0.078 8); --cream: oklch(95.5% 0.022 70); --cream-2: oklch(88% 0.034 62); --candle: oklch(83% 0.125 72); --plum: oklch(22% 0.05 5);
+  /* dusk over the city */
+  --dusk: oklch(35.4% 0.044 255); --dusk-deep: oklch(26% 0.04 260); --frost: oklch(94% 0.012 250); --frost-2: oklch(85% 0.022 252);
+  /* the other walls, each measured from its own picture */
+  --cabin: oklch(85.5% 0.006 180); --cabin-ink: oklch(24% 0.03 220);
+  --hall: oklch(27% 0.012 60); --hall-ink: oklch(94% 0.014 80);
+  --farm: oklch(43.5% 0.052 74); --farm-ink: oklch(96.5% 0.022 85);
+  --slate: oklch(36.7% 0.005 200); --slate-ink: oklch(94.5% 0.006 240);
+  --pav: oklch(86% 0.062 84); --pav-ink: oklch(26% 0.045 50);
+  --sky: oklch(85.5% 0.028 226); --sky-ink: oklch(25% 0.055 245);
+  --night: oklch(33% 0.018 245); --night-ink: oklch(95% 0.014 85);
+  --tile: oklch(38.5% 0.068 29); --tile-ink: oklch(96% 0.022 70);
+  --block: oklch(32% 0.037 284); --block-ink: oklch(95% 0.014 300); --block-2: oklch(86% 0.03 295);
+  --teal: oklch(42% 0.046 204); --teal-ink: oklch(96% 0.014 200);
+  --hair-l: oklch(95.5% 0.022 70 / 0.30); --hair-d: oklch(22% 0.03 40 / 0.30);
+
+  /* small parts: tickets, the night in an unlit window, the block of flats in the margin; --mask is only ever used in masks */
+  --mask: oklch(0% 0 0); --c1: oklch(20% 0.02 60 / 0.35); --c2: oklch(80% 0.05 82); --c3: oklch(93% 0.042 86); --c4: oklch(21% 0.045 25); --c5: oklch(20% 0.06 25 / 0.6); --c6: oklch(36% 0.038 285); --c7: oklch(30% 0.036 283); --c8: oklch(34% 0.03 285); --c9: oklch(19% 0.03 280); --c10: oklch(15% 0.025 280); --c11: oklch(27% 0.022 285); --c12: oklch(12% 0.03 290 / 0.42); --c13: oklch(33% 0.022 285); --c14: oklch(20% 0.02 285); --c15: oklch(24% 0.03 285); --c16: oklch(42% 0.045 265); --c17: oklch(60% 0.07 70); --c18: oklch(88% 0.13 82); --c19: oklch(83% 0.13 75 / 0.75); --c20: oklch(80% 0.11 78);
+
+  --color-paper: var(--wall); --color-paper-2: var(--wall-deep); --color-paper-3: var(--dusk);
+  --color-ink: var(--cream); --color-ink-2: var(--cream-2); --color-muted: var(--cream-2);
+  --color-rule: var(--hair-l); --color-accent: var(--candle); --color-accent-ink: var(--plum); --color-focus: var(--candle);
+  --color-error: var(--candle); --color-success: var(--candle);
+
+  --font-display: "Literata", "Iowan Old Style", "Palatino Linotype", ui-serif, serif;
+  --font-body: "Literata", "Iowan Old Style", "Palatino Linotype", ui-serif, serif;
+  --font-outlier: var(--font-body);
+  --radius-card: 3px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --tracking-display: -0.025em;
+}
