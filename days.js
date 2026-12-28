@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-27',
+    title: 'No signature required',
+    theme: 'The Empty Line',
+    teaser: 'Trump refuses to sign the AI chip bill and it becomes law anyway, Serbia elects the students’ professor, and a space station pump is bolted on but still waiting for its hoses.',
+    path: 'days/2026-12-27/',
+    colors: { paper: 'oklch(47% 0.098 55)', ink: 'oklch(97% 0.014 75)', accent: 'oklch(86% 0.105 78)' },
+    font: 'Besley',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Besley:wght@500..900&display=swap'
+  },
+  {
     date: '2026-12-26',
     title: 'Breath on the glass',
     theme: 'Windows',
