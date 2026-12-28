@@ -1,0 +1,36 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.9375rem; --text-sm: 1rem; --text-md: 1.1875rem; --text-lg: 1.375rem;
+  --text-hero: clamp(3rem, 5.15vw, 6.25rem); --text-section: clamp(2.125rem, 2.9vw + 0.6rem, 3.75rem); --text-sub: clamp(1.375rem, 0.6vw + 1.1rem, 1.75rem); --text-lead: clamp(1.25rem, 0.4vw + 1.1rem, 1.4375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 520ms;
+  --container: 1240px; --gutter: 72px; --gap-columns: 64px; --section-gap: 120px;
+  --z-base: 1; --z-raised: 10; --z-tooltip: 600;
+
+  /* the desk: caramel leather under a lamp, dark wood behind it */
+  --leather: oklch(47% 0.098 55); --leather-deep: oklch(35% 0.08 50); --leather-ink: oklch(97% 0.014 75); --leather-ink-2: oklch(90% 0.035 70);
+  --wood: oklch(16% 0.022 300); --lamp: oklch(86% 0.105 78);
+  /* royal blue ink, red stamp, cool white paper */
+  --ink: oklch(42% 0.2 268); --ink-deep: oklch(27% 0.11 270); --stamp: oklch(51% 0.196 29);
+  --sheet: oklch(97.4% 0.005 270); --sheet-2: oklch(91.5% 0.011 270); --sheet-3: oklch(84% 0.016 270); --type: oklch(23% 0.04 272); --type-2: oklch(42% 0.035 272);
+  /* the other papers and rooms, each measured from its own picture */
+  --wall: oklch(79% 0.022 250); --wall-ink: oklch(22% 0.045 262); --wall-2: oklch(34% 0.05 262);
+  --orbit: oklch(17% 0.055 268); --orbit-ink: oklch(96% 0.012 255); --orbit-2: oklch(86% 0.035 255);
+  --low: oklch(20% 0.022 45); --low-ink: oklch(92% 0.018 75); --low-2: oklch(82% 0.028 70);
+  --grey: oklch(72% 0.012 262); --grey-sheet: oklch(95% 0.005 262);
+  --chart: oklch(91% 0.028 218); --chart-ink: oklch(25% 0.055 255);
+  --oche: oklch(33% 0.105 35); --oche-ink: oklch(96.5% 0.018 60); --oche-2: oklch(89% 0.045 55);
+  --water: oklch(50% 0.13 250); --water-ink: oklch(98% 0.01 240);
+  --blotter: oklch(83% 0.052 285); --blotter-ink: oklch(24% 0.075 275); --blotter-2: oklch(35% 0.07 275);
+  --hair-d: oklch(27% 0.06 270 / 0.28); --hair-l: oklch(97% 0.014 75 / 0.34); --margin: oklch(60% 0.15 25 / 0.55);
+  --shade-1: oklch(18% 0.04 40 / 0.5); --shade-2: oklch(18% 0.04 40 / 0.28); --shade-0: oklch(18% 0.04 40 / 0); --veil: oklch(20% 0.05 45 / 0.62); --night-veil: oklch(14% 0.05 268 / 0.72); --mask: oklch(0% 0 0); --mask-2: oklch(0% 0 0 / 0.72); --shade-3: oklch(23% 0.04 272 / 0.16);
+
+  --color-paper: var(--leather-deep); --color-paper-2: var(--leather); --color-paper-3: var(--sheet);
+  --color-ink: var(--leather-ink); --color-ink-2: var(--leather-ink-2); --color-muted: var(--leather-ink-2);
+  --color-rule: var(--hair-l); --color-accent: var(--ink); --color-accent-ink: var(--sheet); --color-focus: var(--lamp);
+  --color-error: var(--stamp); --color-success: var(--ink);
+
+  --font-display: "Besley", "Clarendon", "Rockwell", ui-serif, serif; --font-body: "Libre Franklin", "Franklin Gothic Book", "Arial", ui-sans-serif, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 2px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --tracking-display: -0.022em;
+  --lift: 0 1px 0 var(--sheet-3), 0 2px 0 var(--sheet-2), 0 3px 0 var(--sheet-3), 0 14px 22px var(--shade-2), 0 34px 70px var(--shade-1);
+}
