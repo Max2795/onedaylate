@@ -1,0 +1,28 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 1rem; --text-sm: 1.0625rem; --text-md: 1.25rem; --text-lg: 1.375rem;
+  --text-hero: clamp(3.9rem, 9.2vw, 9.5rem); --text-section: clamp(2.5rem, 3.6vw + 0.7rem, 4.75rem); --text-sub: clamp(1.45rem, 0.5vw + 1.2rem, 1.8rem); --text-lead: clamp(1.35rem, 0.5vw + 1.15rem, 1.6rem); --text-mile: clamp(1.9rem, 3vw + 0.6rem, 3.6rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 620ms;
+  --container: 1240px; --gutter: 72px; --gap-columns: 56px; --section-gap: 120px; --measure: 37rem; --edge: max(var(--gutter), (100vw - var(--container)) / 2 + var(--gutter));
+  --z-base: 1; --z-raised: 10; --z-tooltip: 600;
+
+  /* the lamp and the night water it stands in */
+  --night: oklch(16.5% 0.033 212); --night-2: oklch(22% 0.04 208); --moon: oklch(95.5% 0.018 125); --moon-2: oklch(86% 0.03 165); --lamp: oklch(91% 0.098 96); --lamp-ink: oklch(19% 0.035 210); --ember: oklch(80% 0.125 72);
+  /* the light of each later hour, measured from its own water and sky */
+  --derwent: oklch(88% 0.062 76); --derwent-ink: oklch(25% 0.048 45); --derwent-2: oklch(38% 0.055 45);
+  --haze: oklch(83% 0.03 92); --haze-ink: oklch(23% 0.022 100); --haze-2: oklch(36% 0.026 100);
+  --gale: oklch(27.5% 0.027 205); --gale-ink: oklch(95% 0.011 200); --gale-2: oklch(87% 0.018 200);
+  --dawn: oklch(92% 0.006 205); --dawn-ink: oklch(23% 0.022 215); --dawn-2: oklch(37% 0.024 215);
+  --shoal: oklch(33% 0.07 215); --shoal-ink: oklch(97.5% 0.018 185);
+  --dusk: oklch(80% 0.062 38); --dusk-ink: oklch(23% 0.05 260); --dusk-2: oklch(33% 0.05 262);
+  --sauce: oklch(37% 0.142 27); --sauce-ink: oklch(97.5% 0.02 80);
+  --cabin: oklch(26% 0.032 168); --cabin-2: oklch(41% 0.042 164); --cabin-3: oklch(17% 0.024 170); --cabin-ink: oklch(95% 0.018 110); --cabin-soft: oklch(87% 0.03 130); --set-1: oklch(56% 0.045 160); --set-2: oklch(37% 0.042 166); --glass: oklch(84% 0.1 82); --trace: oklch(90% 0.15 150); --needle: oklch(57% 0.21 28);
+  --flag-red: oklch(54% 0.2 27); --flag-yellow: oklch(85% 0.165 90); --flag-blue: oklch(40% 0.13 258); --flag-black: oklch(20% 0.01 260); --flag-white: oklch(97% 0.006 90);
+  --hair-l: oklch(95% 0.02 125 / 0.3); --hair-d: oklch(23% 0.03 230 / 0.28); --veil: oklch(15% 0.028 212 / 0.62); --shade: oklch(8% 0.02 200 / 0.55); --none: oklch(15% 0.028 212 / 0);
+
+  --color-paper: var(--night); --color-paper-2: var(--night-2); --color-paper-3: var(--cabin); --color-ink: var(--moon); --color-ink-2: var(--moon-2); --color-muted: var(--moon-2); --color-rule: var(--hair-l); --color-accent: var(--lamp); --color-accent-ink: var(--lamp-ink); --color-focus: var(--lamp); --color-error: var(--needle); --color-success: var(--trace);
+
+  --font-display: "Faculty Glyphic", "Optima", "Candara", ui-sans-serif, sans-serif; --font-body: "Alegreya Sans", "Optima", "Candara", ui-sans-serif, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 3px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --tracking-display: -0.025em;
+}

@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-28',
+    title: 'Ninety miles',
+    theme: 'The Morro Light',
+    teaser: 'The United States bombs a shipyard in Havana and Cuba breaks off all diplomatic ties, a second storm in five days turns the lights off along the American coast, and scientists make a battery you can eat.',
+    path: 'days/2026-12-28/',
+    colors: { paper: 'oklch(16.5% 0.033 212)', ink: 'oklch(95.5% 0.018 125)', accent: 'oklch(91% 0.098 96)' },
+    font: 'Faculty Glyphic',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Faculty+Glyphic&display=swap'
+  },
+  {
     date: '2026-12-27',
     title: 'No signature required',
     theme: 'The Empty Line',
