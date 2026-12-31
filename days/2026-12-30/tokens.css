@@ -1,0 +1,24 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-note: 1rem; --text-md: 1.1875rem; --text-sub: 1.4375rem; --text-lead: clamp(1.3125rem, 0.55vw + 1.13rem, 1.5625rem); --text-big: clamp(1.6rem, 1.5vw + 1.1rem, 2.4rem);
+  --text-title: clamp(4.4rem, 11vw, 10.5rem); --text-section: clamp(2.35rem, 3.6vw + 1.1rem, 4.6rem); --text-plain: clamp(1.85rem, 1.7vw + 1.2rem, 2.75rem); --text-stencil: clamp(2.1rem, 3.7vw, 3rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-door: 2600ms;
+  --container: 1200px; --gutter: 56px; --z-words: 4; --z-tooltip: 600;
+  /* the shed at dusk */
+  --color-paper: oklch(28% 0.105 291); --color-paper-2: oklch(34% 0.115 291); --color-paper-3: oklch(22% 0.085 290);
+  --color-ink: oklch(97% 0.018 85); --color-ink-2: oklch(87% 0.045 295); --color-muted: oklch(76% 0.06 295);
+  --color-rule: oklch(97% 0.018 85 / 0.3); --color-accent: oklch(81% 0.168 75); --color-accent-ink: oklch(24% 0.08 291); --color-focus: oklch(88% 0.15 88);
+  /* the wet street */
+  --street: oklch(88.5% 0.012 262); --street-ink: oklch(24% 0.035 268); --street-ink-2: oklch(38% 0.03 266); --street-rule: oklch(38% 0.03 266 / 0.35);
+  /* the shed floor under the lamps */
+  --floor: oklch(91.5% 0.026 302); --floor-2: oklch(86% 0.04 302); --floor-ink: oklch(24% 0.085 291); --floor-ink-2: oklch(38% 0.08 292); --floor-rule: oklch(24% 0.085 291 / 0.28);
+  --lamp: oklch(94% 0.085 86 / 0.72); --lamp-0: oklch(93% 0.09 88 / 0); --stencil: oklch(63% 0.17 58); --orange: oklch(60% 0.19 45); --leaf: oklch(47% 0.12 145); --leaf-2: oklch(62% 0.15 138);
+  --road: oklch(84% 0.04 300); --morning: oklch(96% 0.028 78); --petal: oklch(98.5% 0.012 85); --petal-2: oklch(88% 0.035 300); --glass: oklch(80% 0.05 280 / 0.42); --glass-2: oklch(99% 0.005 280 / 0.75); --pool: oklch(70% 0.08 270 / 0.36); --shade: oklch(24% 0.085 291 / 0.2);
+  --wall: oklch(86.5% 0.045 300); --concrete: oklch(88.5% 0.02 302);
+  --tin-1: oklch(46% 0.08 291); --tin-2: oklch(33% 0.09 291); --tin-3: oklch(25% 0.08 291);
+  --pool-warm: oklch(62% 0.13 55 / 0.3); --pool-cool: oklch(55% 0.14 290 / 0.4);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75 .9' numOctaves='3' stitchTiles='stitch' result='a'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .1 0 0 0 0 .32 0 0 0 1.2 -.62'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23n)' opacity='.26'/%3E%3C/svg%3E");
+  --font-display: "Sansita", "Cooper Black", ui-serif, serif; --font-body: "Golos Text", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-display);
+  --radius-card: 10px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --tracking-display: -0.012em;
+}

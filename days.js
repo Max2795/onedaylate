@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-30',
+    title: 'Rain check',
+    theme: 'The Float Barn',
+    teaser: 'The Rose Parade is moved by the weather for the first time since 1890, banks and a parliament switch themselves off to keep hackers out, and in Ukraine a truce begins at the end of a very bad day.',
+    path: 'days/2026-12-30/',
+    colors: { paper: 'oklch(28% 0.105 291)', ink: 'oklch(97% 0.018 85)', accent: 'oklch(81% 0.168 75)' },
+    font: 'Sansita',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Sansita:wght@800;900&display=swap'
+  },
+  {
     date: '2026-12-29',
     title: 'Nothing is missing',
     theme: 'The Key Cutter',
