@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-29',
+    title: 'Nothing is missing',
+    theme: 'The Key Cutter',
+    teaser: 'Somebody copies the code of two Google AI models and the originals never move, the UN talks about Cuba for more than three hours and decides nothing, and the space station’s spare pump finally gets its turn.',
+    path: 'days/2026-12-29/',
+    colors: { paper: 'oklch(80% 0.115 2)', ink: 'oklch(23% 0.065 312)', accent: 'oklch(53.5% 0.205 26)' },
+    font: 'Chango',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Chango&display=swap'
+  },
+  {
     date: '2026-12-28',
     title: 'Ninety miles',
     theme: 'The Morro Light',
