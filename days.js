@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2026-12-31',
+    title: 'The six comes down',
+    theme: 'The Rooftop Sign',
+    teaser: 'The world changes one digit and takes 25 hours to do it, oil jumps 7% on talk of new strikes on Iran, and in Kyiv the light comes back just in time for the party.',
+    path: 'days/2026-12-31/',
+    colors: { paper: 'oklch(27.5% 0.036 126)', ink: 'oklch(93.5% 0.05 84)', accent: 'oklch(68% 0.19 40)' },
+    font: 'Stick No Bills',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Stick+No+Bills:wght@500..800&display=swap'
+  },
+  {
     date: '2026-12-29',
     title: 'Nothing is missing',
     theme: 'The Key Cutter',
