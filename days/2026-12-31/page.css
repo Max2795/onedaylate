@@ -1,0 +1,197 @@
+/* Hallmark · shape: one long drop down the face of a building, each story a sign bolted to the wall, a cable with the 6 beside it · genre: editorial · theme: custom · job: read · idea: "A roof crew takes the 6 off the year and lowers it past the day's news, and its lamp lights the wall as it goes" · vibe: "cold roof, warm bulbs, painted steel, a little tired"
+ * paper: oklch(33% 0.042 124) · accent: oklch(57% 0.2 37) · display: Stick No Bills · body: Sofia Sans · hero: the sign on the roof with the 6 hanging off it, lit in real time · nav: none, the second count painted on the wall · footer: sources by story · imagery: drawn in code (WebGL2 light simulation) · signature: switch off the 6 and the whole roof loses its light
+ * axes: dark/display-condensed/warm · posture: olive glazed brick, orange steel, tungsten light, every sign its own paint · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: R, the phone gets its own two-row sign and its own cable lane */
+/* Hallmark · waive 24b · .sign, .roof__wall, .roof__words, .lot, .pair, .flaps, .plates · drawing measurements: text is seated inside painted rims, bolts and lamps · waive 58 · a news page carries its full text */
+@import url("./tokens.css");
+@import url("./base.css");
+
+body { background: var(--night); line-height: 1.55; font-variant-numeric: lining-nums; }
+h1, h2 { font-weight: 800; line-height: 1.02; letter-spacing: var(--tracking-display); }
+h2 { font-size: var(--text-section); }
+h3 { font-size: 1.75rem; font-weight: 750; line-height: 1.1; }
+p + p { margin-top: 0.85em; } h2 + p { margin-top: 0.7em; } h3 + p { margin-top: 0.35em; } p + h3 { margin-top: 1.15em; }
+p, p:not([class]) { max-width: 66ch; }
+.lead { font-size: var(--text-lead); line-height: 1.45; }
+.small { font-size: 1.125rem; line-height: 1.45; }
+.src { font-size: 1rem; line-height: 1.5; }
+p + .src { margin-top: 1.3em; }
+.where { font-weight: 650; font-size: 1.125rem; }
+.wordmark { font-family: var(--font-display); font-weight: 800; font-size: 1.625rem; line-height: 1; }
+.skip { position: absolute; left: var(--space-md); top: -90px; z-index: var(--z-tooltip); background: var(--tungsten); color: var(--color-ink); padding: var(--space-sm) var(--space-md); }
+.skip:focus { top: var(--space-md); }
+
+.acts { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: var(--space-xs) 20px; border: 2px solid transparent; border-radius: var(--radius-card); font-family: var(--font-body); font-size: 1.125rem; font-weight: 750; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; background: transparent; color: inherit; transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short), color var(--dur-short); }
+.btn:active { transform: translateY(2px); }
+.btn--go { background: var(--tungsten); color: var(--color-ink); }
+.btn--ghost { border-color: currentColor; }
+.btn--red { background: var(--color-accent); color: var(--color-accent-ink); font-size: 1.25rem; padding-inline: var(--space-lg); min-height: 56px; border-color: var(--tungsten); }
+.btn:disabled, .btn:disabled:hover { background: var(--tin); color: var(--color-rule); border-color: var(--color-muted); cursor: not-allowed; }
+.btn--tin { background: var(--tin); color: var(--tungsten); border-color: var(--bulb); }
+@media (hover: hover) { .btn--go:hover, .btn--ghost:hover, .btn--tin:hover { background: var(--bulb); color: var(--color-ink); } .btn--red:not(:disabled):hover { background: var(--tungsten); color: var(--color-ink); } }
+
+/* the building. Without the light engine it is a plain drawn wall; with it, #light covers the same wall */
+main { position: relative; isolation: isolate; overflow: clip; color: var(--tungsten);
+  background: linear-gradient(var(--brick-dark) 2px, transparent 2px) 0 0 / 100% 20px, linear-gradient(90deg, var(--brick-dark) 2px, transparent 2px) 0 0 / 56px 40px, linear-gradient(90deg, var(--brick-dark) 2px, transparent 2px) 28px 20px / 56px 40px, linear-gradient(90deg, var(--brick-light), transparent 30%, transparent 70%, var(--brick-dark)), var(--color-paper); }
+#light { position: absolute; left: 0; top: 0; z-index: -1; display: none; pointer-events: none; }
+.lit #light { display: block; }
+.six { position: absolute; left: 0; top: 0; z-index: 2; width: 120px; height: 170px; padding: 0; border: 0; background: none; cursor: grab; touch-action: pan-y; border-radius: 40px; }
+.six:active { cursor: grabbing; }
+
+.sign { position: relative; color: var(--on, var(--color-ink)); padding: 34px 36px 36px; }
+.sign::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--face, var(--tin)); border-radius: var(--radius-card); box-shadow: 0 14px 22px var(--shade); }
+.lit .sign::before { box-shadow: none; }
+.sign[data-sign="tin"] { --on: var(--tungsten); --face: var(--tin); }
+.sign[data-sign="plaster"] { --face: var(--plaster); }
+.sign[data-sign="plate"] { --face: var(--plate); --on: var(--color-accent-ink); }
+
+/* ---------- the roof ---------- */
+.roof { position: relative; min-height: max(100svh, 620px); display: grid; grid-template-rows: auto auto minmax(230px, 1fr) auto; background: linear-gradient(var(--color-paper-3), var(--night)); }
+.lit .roof { background: none; }
+.roof > * { position: relative; }
+.roof__top { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); max-width: none; padding: 20px 48px 0; }
+.roof__date { font-weight: 650; }
+.roof h1 { font-size: clamp(3.5rem, min(9.4vw, 15.5vh), 9.75rem); line-height: 0.9; padding: 10px 48px 0; text-wrap: nowrap; }
+.roof__wall { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; max-width: calc(1280px + 48px); width: 100%; margin-inline: auto; padding: 74px calc(var(--edge) + var(--pad)) 34px; }
+.roof__words { padding: 22px 26px var(--space-lg); max-width: 690px; }
+.roof__lead { font-size: 1.25rem; line-height: 1.42; }
+.roof__words .acts { margin-top: var(--space-md); }
+.roof__play { flex: none; display: flex; flex-direction: column; align-items: stretch; gap: var(--space-sm); } .roof__play .btn--red { min-width: 196px; }
+.btn--sound { background: var(--tin); }
+
+/* ---------- floors ---------- */
+.floor, .pair, .hours, .year, .plates, .mural { width: 100%; max-width: calc(1280px - var(--pad) * 2); margin-inline: auto; }
+.lot, .floor--open, .straight { padding-inline: calc(var(--edge) + var(--pad)); }
+.floor { display: grid; grid-template-columns: var(--lane) minmax(0, 640px) minmax(0, 1fr); gap: var(--gap); align-items: start; }
+.floor > :first-child { grid-column: 2; }
+.floor > :nth-child(2) { grid-column: 3; }
+.floor--r { grid-template-columns: minmax(0, 1fr) minmax(0, 640px) var(--lane); }
+.floor--r > :nth-child(2) { grid-column: 1; grid-row: 1; }
+.lot { padding-block: 68px 72px; display: grid; gap: 66px; }
+.floor--open { max-width: 1328px; padding-block: var(--space-xl) var(--space-3xl); }
+.floor--open .art { grid-column: 3; grid-row: 1; align-self: stretch; min-height: 300px; }
+.floor--open .sec { grid-column: 3; grid-row: 1; align-self: end; }
+.side { display: grid; gap: 44px; align-content: start; }
+.sec { display: block; height: 190px; }
+.pair { display: grid; grid-template-columns: var(--lane) minmax(0, 560px) minmax(0, 1fr); gap: var(--gap); align-items: center; }
+.pair--flip { grid-template-columns: minmax(0, 1fr) minmax(0, 560px) var(--lane); }
+.pair > .sign { grid-column: 2; grid-row: 1; }
+.pair > .prop { grid-column: 3; grid-row: 1; }
+.pair--flip > .prop { grid-column: 1; }
+.prop { display: grid; gap: 18px; justify-items: center; }
+.art { width: 100%; min-height: 340px; }
+.art--price { height: 560px; } .art--drums { height: 430px; } .art--bulbs { height: 500px; } .art--votes { height: 720px; } .art--banner { height: 520px; } .art--copper { height: 380px; }
+.art--strangers { height: 412px; } .art--harbour { height: 390px; } .art--bell { height: 380px; } .art--ball { height: 390px; }
+.cap { position: relative; color: var(--color-ink); font-size: 1.125rem; line-height: 1.35; padding: var(--space-sm) var(--space-md); }
+.cap::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--milk); }
+.ledge, .park { height: 64px; }
+.floor--src > .sign { padding: 18px 26px; }
+
+.hours { margin-block: 0; height: 210px; position: relative; }
+.hours__ends { position: absolute; inset: auto 24px 14px; display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); font-weight: 700; }
+.mural { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+.mural .art { height: 430px; }
+.mural__text { font-size: var(--text-lead); line-height: 1.45; position: absolute; left: 50%; bottom: 34px; translate: -50% 0; width: min(86%, 760px); text-align: center; color: var(--tungsten); }
+
+.flaps { display: flex; gap: 14px; margin-block: 20px 0; max-width: none; font-family: var(--font-display); font-weight: 700; font-size: 2.25rem; line-height: 1; color: var(--tungsten); background: var(--coal); padding: var(--space-sm) 14px; border-radius: 4px; width: fit-content; }
+.flaps span { white-space: nowrap; } .flaps b { display: inline-block; min-width: 0.62em; text-align: center; padding: 5px var(--space-3xs); margin-right: var(--space-3xs); border-radius: 3px; background: linear-gradient(var(--color-paper-2) 48%, var(--night) 48%, var(--night) 52%, var(--color-paper-3) 52%); font-weight: inherit; }
+.flaps b.turn { animation: flap 90ms linear; }
+@keyframes flap { from { transform: scaleY(0.2); } to { transform: none; } }
+.flaps__n { align-self: center; font-size: 1.625rem; } .flaps__d { color: var(--bulb); }
+
+.year { margin-inline: auto; padding: 32px var(--space-xl) 38px; }
+.tubes { margin: 22px 0 0; display: grid; gap: var(--space-md); }
+.tubes > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); align-items: center; gap: var(--space-md); }
+.tubes dt { font-weight: 700; } .tubes dd { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) 84px; gap: var(--space-md); align-items: center; }
+.tubes i { display: block; height: 30px; position: relative; } .tubes b { font-family: var(--font-display); font-size: 1.75rem; font-weight: 800; }
+html:not(.lit) .tubes i::before { content: ""; position: absolute; left: 0; top: 9px; height: 12px; border-radius: 6px; width: calc(var(--v) / 48 * 100%); background: var(--bulb); }
+
+/* ---------- told straight: still, snow light ---------- */
+.straight { padding-block: 0 56px; }
+.wide { width: calc(100% + (var(--edge) + var(--pad)) * 2); margin-inline: calc((var(--edge) + var(--pad)) * -1); }
+.art--valley { height: 560px; } .art--kyiv { height: 620px; }
+.plain { max-width: 1216px; margin-inline: auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 48px 32px; padding-block: 56px 72px; align-items: start; }
+.plain__a { grid-column: 1 / span 7; } .plain__a--r { grid-column: 6 / span 7; } .plain__b { grid-column: span 6; }
+.quiet { min-height: 0; grid-column: span 5; align-self: stretch; } .quiet--l { grid-column: 1 / span 5; }
+#kyiv { grid-column: 3 / span 8; }
+
+/* ---------- trending, numbers ---------- */
+#trending { gap: 58px; }
+.plates { margin-block: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 44px; }
+.plates .sign { padding: 34px 32px 34px; text-align: center; }
+.plates dt { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.5rem, 3.7vw, 3.25rem); line-height: 1; white-space: nowrap; }
+.plates dd { margin: 10px 0 0; line-height: 1.4; text-wrap: balance; }
+.street { height: 560px; }
+
+/* ---------- the end ---------- */
+.end { position: relative; display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 1fr); column-gap: var(--space-xl); min-height: 1080px; padding: 110px max(56px, calc((100% - 1216px) / 2)) 300px; }
+.end__text { grid-column: 1; grid-row: 1; } .end__pic { grid-column: 2; grid-row: 1; }
+.end h2 { font-size: clamp(3rem, 5.6vw, 5.25rem); line-height: 0.95; }
+.end .lead { margin-top: 0.9em; }
+
+.foot { background: var(--night); color: var(--tungsten); }
+.foot__in { max-width: 1216px; margin-inline: auto; padding: 88px var(--space-lg) 72px; }
+.foot h3 { font-family: var(--font-body); font-size: 1.125rem; font-weight: 750; }
+.foot p { font-size: 1.0625rem; line-height: 1.55; }
+.foot__cols { columns: 3; column-gap: 44px; margin-top: 36px; } .foot__cols > div { break-inside: avoid; margin-bottom: 26px; }
+.foot__end { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--color-muted); display: grid; gap: 14px; }
+.day-nav { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: 6px; }
+
+/* drawn stills for a browser without scripts or WebGL */
+:is(html:not(.js), .no-gl) .art { background: center / cover no-repeat; border-radius: var(--radius-card); }
+:is(html:not(.js), .no-gl) .roof { isolation: isolate; background: linear-gradient(var(--color-paper-3) calc(100% - 420px), transparent 0); }
+:is(html:not(.js), .no-gl) .roof__slot::before { content: ""; position: absolute; left: 0; right: 0; bottom: -54px; z-index: -1; aspect-ratio: 1280 / 551; background: url("stills/roof-wide.webp") center bottom / 100% auto no-repeat; }
+:is(html:not(.js), .no-gl) .end { background: var(--tin); }
+:is(html:not(.js), .no-gl) .end__pic { background: url("stills/finale.webp") center top / contain no-repeat; }
+:is(html:not(.js), .no-gl) .art--ball { background-image: url("stills/ball.webp"); }
+:is(html:not(.js), .no-gl) .art--banner { background-image: url("stills/banner.webp"); }
+:is(html:not(.js), .no-gl) .art--bell { background-image: url("stills/bell.webp"); }
+:is(html:not(.js), .no-gl) .art--bulbs { background-image: url("stills/bulbs.webp"); }
+:is(html:not(.js), .no-gl) .art--copper { background-image: url("stills/copper.webp"); }
+:is(html:not(.js), .no-gl) .art--dog { background-image: url("stills/dog.webp"); }
+:is(html:not(.js), .no-gl) .art--drums { background-image: url("stills/drums.webp"); }
+:is(html:not(.js), .no-gl) .art--five { background-image: url("stills/five.webp"); }
+:is(html:not(.js), .no-gl) .art--hands { background-image: url("stills/hands.webp"); }
+:is(html:not(.js), .no-gl) .art--harbour { background-image: url("stills/harbour.webp"); }
+:is(html:not(.js), .no-gl) .art--kyiv { background-image: url("stills/kyiv.webp"); }
+:is(html:not(.js), .no-gl) .art--mural { background-image: url("stills/mural.webp"); }
+:is(html:not(.js), .no-gl) .art--open { background-image: url("stills/open.webp"); }
+:is(html:not(.js), .no-gl) .art--price { background-image: url("stills/price.webp"); }
+:is(html:not(.js), .no-gl) .art--shutter { background-image: url("stills/shutter.webp"); }
+:is(html:not(.js), .no-gl) .art--strangers { background-image: url("stills/strangers.webp"); }
+:is(html:not(.js), .no-gl) .art--street { background-image: url("stills/street.webp"); }
+:is(html:not(.js), .no-gl) .art--valley { background-image: url("stills/valley.webp"); }
+:is(html:not(.js), .no-gl) .art--votes { background-image: url("stills/votes.webp"); }
+:is(html:not(.js), .no-gl) .art--windows { background-image: url("stills/windows.webp"); }
+
+@media (max-width: 999px) {
+  :root { --edge: 0px; --pad: 20px; --lane: 92px; --gap: 22px; }
+  .floor, .floor--r { grid-template-columns: minmax(0, 1fr); } .floor > *, .floor > :first-child, .floor > :nth-child(2), .floor--r > :nth-child(2) { grid-column: 1; grid-row: auto; }
+  .floor--open .art, .floor--open .sec { grid-row: auto; } 
+  .pair, .pair--flip { grid-template-columns: minmax(0, 1fr); gap: 34px; } .pair > .sign, .pair > .prop, .pair--flip > .prop { grid-column: 1; grid-row: auto; }
+  .floor .sign, .pair .sign { max-width: 700px; width: 100%; margin-inline: auto; }
+  .foot__cols { columns: 2; } .plates { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px var(--space-lg); }
+  .plain { grid-template-columns: minmax(0, 1fr); } .plain > * { grid-column: 1 !important; max-width: 760px; width: 100%; margin-inline: auto; } .quiet { display: none; }
+  .end { grid-template-columns: minmax(0, 1fr); padding: 0 28px 72px; min-height: 0; } .end__pic { grid-column: 1; grid-row: 1; height: 620px; } .end__text { grid-row: 2; padding-top: 56px; }
+}
+@media (max-width: 699px) {
+  :root { --pad: 14px; }
+  .roof { min-height: max(100svh, 700px); }
+  .roof__top { padding: 14px 18px 0; } .roof__top .wordmark { font-size: 1.375rem; white-space: nowrap; } .roof__date { font-size: 1rem; white-space: nowrap; }
+  .roof h1 { font-size: clamp(2.75rem, min(15.6vw, 9.2vh), 5.5rem); line-height: 0.88; padding: var(--space-xs) 18px 0; text-wrap: balance; max-width: 6.2em; }
+  .roof__wall { flex-direction: column-reverse; align-items: stretch; padding: 62px 14px var(--space-md); gap: var(--space-sm); }
+  .roof__words { padding: 15px var(--space-md) var(--space-md); } .roof__lead { font-size: 1.125rem; line-height: 1.36; } .roof__words .acts { margin-top: var(--space-sm); gap: var(--space-xs); } .roof__words .btn { flex: 1 1 auto; padding-inline: var(--space-xs); font-size: 1rem; }
+  .roof__play { align-self: flex-start; gap: var(--space-xs); } .roof__play .btn { min-height: 48px; }
+  .sign { padding: 26px 20px 26px; } .lot { padding-block: var(--space-2xl) var(--space-2xl); gap: 56px; }
+  .hours { height: 296px; } .hours__ends { inset: auto 14px 14px; flex-wrap: wrap; } .hours__ends .btn { order: 3; flex-basis: 100%; } .hours__ends span:last-child { text-align: right; max-width: 48%; }
+  .sec { height: 124px; } .side { gap: 30px; } .art { min-height: 300px; }
+  .art--price { height: 480px; } .art--votes { height: 680px; } .art--drums { height: 340px; } .art--bulbs { height: 490px; } .art--banner { height: 440px; }
+  .mural .art { height: 420px; } .mural__text { width: calc(100% - 40px); bottom: 22px; }
+  .year { padding: 26px 20px 28px; } .tubes > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-3xs); } .tubes dd { grid-template-columns: minmax(0, 1fr) 76px; }
+  .flaps { font-size: 1.4375rem; gap: var(--space-xs); padding-inline: 9px; } .flaps__n { font-size: 1.125rem; } .flaps b { min-width: 0.56em; margin-right: 1px; }
+  .art--valley { height: 380px; } .art--kyiv { height: 560px; } .plain { padding-block: var(--space-xl) 56px; gap: var(--space-xl); }
+  .plates { grid-template-columns: minmax(0, 1fr); } .street { height: 460px; }
+  .end { padding: 0 20px var(--space-2xl); } .foot__cols { columns: 1; } .foot__in { padding: var(--space-2xl) 20px 56px; }
+  :is(html:not(.js), .no-gl) .roof__slot::before { aspect-ratio: 750 / 1108; background-image: url("stills/roof-tall.webp"); }
+}
