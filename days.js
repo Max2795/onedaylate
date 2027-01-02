@@ -1,6 +1,16 @@
 /* The list of days, newest first. Add one entry per new page. */
 window.DAYS = [
   {
+    date: '2027-01-01',
+    title: 'The whole Earth',
+    theme: 'The Globe Maker',
+    teaser: 'The United States and Israel go back to bombing Iran and Iran says it has hit back in five countries, a truce in Ukraine runs out on time, and the man who asked to see the whole Earth in one picture dies at 88.',
+    path: 'days/2027-01-01/',
+    colors: { paper: 'oklch(91% 0.088 103)', ink: 'oklch(27% 0.06 228)', accent: 'oklch(52% 0.19 30)' },
+    font: 'Libre Caslon Condensed',
+    fontCss: 'https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:wght@400..700&display=swap'
+  },
+  {
     date: '2026-12-29',
     title: 'Nothing is missing',
     theme: 'The Key Cutter',
