@@ -1,0 +1,27 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-tag: 1rem; --text-note: 1rem; --text-md: 1.1875rem; --text-sub: 1.625rem; --text-lead: clamp(1.25rem, 0.4vw + 1.1rem, 1.4rem);
+  --text-title: clamp(4.1rem, 9.2vw, 9.5rem); --text-section: clamp(2.35rem, 2.4vw + 1.3rem, 3.6rem); --text-figure: clamp(2rem, 2.6vw + 0.6rem, 3.2rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-thump: cubic-bezier(0.5, 0, 0.9, 0.4);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 480ms; --dur-print: 1100ms;
+  --container: 1240px; --gutter: 56px; --sheet: 620px; --strip: 40svh;
+  --z-stage: 1; --z-sheets: 2; --z-hero: 3; --z-tooltip: 600;
+  /* the workshop: primrose walls, sea ink, sealing-wax red, green linoleum */
+  --color-paper: oklch(91% 0.088 103); --color-paper-2: oklch(97.5% 0.012 100); --color-paper-3: oklch(87% 0.092 102);
+  --color-ink: oklch(27% 0.06 228); --color-ink-2: oklch(38% 0.055 228); --color-muted: oklch(44% 0.045 228);
+  --color-rule: oklch(27% 0.06 228 / 0.3); --color-accent: oklch(52% 0.19 30); --color-accent-ink: oklch(98% 0.012 95); --color-focus: oklch(42% 0.17 260);
+  --calm: oklch(93.5% 0.01 235); --calm-2: oklch(86% 0.018 235); --calm-3: oklch(70% 0.025 235);
+  --red: var(--color-accent); --red-lit: oklch(66% 0.19 33); --red-deep: oklch(38% 0.14 28);
+  --lino: oklch(60% 0.078 172); --lino-deep: oklch(38% 0.055 178); --lino-pale: oklch(86% 0.05 170);
+  --sea: oklch(82% 0.062 205); --sea-lit: oklch(90% 0.045 200); --sea-deep: oklch(58% 0.09 218);
+  --navy: oklch(36% 0.085 242); --navy-lit: oklch(56% 0.1 240); --navy-deep: oklch(24% 0.06 242);
+  --birch-1: oklch(92% 0.05 84); --birch-2: oklch(84% 0.07 78); --birch-3: oklch(70% 0.085 68);
+  --brass-1: oklch(95% 0.07 94); --brass-2: oklch(82% 0.12 86); --brass-3: oklch(64% 0.11 76); --brass-4: oklch(46% 0.085 68);
+  --leaf: oklch(72% 0.13 142); --leaf-lit: oklch(83% 0.13 136); --leaf-deep: oklch(48% 0.11 150);
+  --rose: oklch(83.5% 0.088 32); --lilac: oklch(83% 0.065 318); --peach: oklch(87% 0.09 66); --butter: oklch(90% 0.1 96); --mint: oklch(86% 0.085 142);
+  --night: oklch(0% 0 0); --starlight: oklch(97% 0.008 235); --starlight-2: oklch(84% 0.015 235);
+  --shadow: oklch(27% 0.06 228 / 0.32); --shadow-soft: oklch(27% 0.06 228 / 0.16); --shine: oklch(100% 0 0 / 0.7); --shine-soft: oklch(100% 0 0 / 0.28); --clear: oklch(100% 0 0 / 0);
+  --font-display: "Libre Caslon Condensed", "Iowan Old Style", "Times New Roman", serif; --font-body: "Wix Madefor Text", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-display);
+  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 2px 3px var(--shadow-soft), 0 18px 40px var(--shadow-soft);
+  --tracking-display: -0.018em;
+}
